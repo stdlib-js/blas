@@ -1109,6 +1109,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`7414cd8`](https://github.com/stdlib-js/stdlib/commit/7414cd8eb359546ccd2c761c4683e06afda24a80) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/cgemv` [(#16935)](https://github.com/stdlib-js/stdlib/pull/16935) _(by Devansh Patel)_
 -   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
 -   [`bf437fe`](https://github.com/stdlib-js/stdlib/commit/bf437fee3a98dbf33ecf0b5f38c84f4978467adb) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dgemm` [(#16793)](https://github.com/stdlib-js/stdlib/pull/16793) _(by Aditya Kumar)_
 -   [`2fed713`](https://github.com/stdlib-js/stdlib/commit/2fed713a78e525fc5af8c335a93a63e52860ad60) - **docs:** update related packages sections [(#16912)](https://github.com/stdlib-js/stdlib/pull/16912) _(by stdlib-bot)_
