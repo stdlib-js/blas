@@ -1109,6 +1109,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`54378ea`](https://github.com/stdlib-js/stdlib/commit/54378ea4e13473a3d2f6d6d78ac1a7e9cd6253dd) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/daxpb` [(#16936)](https://github.com/stdlib-js/stdlib/pull/16936) _(by SARTHAK)_
 -   [`755a186`](https://github.com/stdlib-js/stdlib/commit/755a1861ba104664b04d807fb2b9c64e3a02b4a7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/saxpb` [(#16944)](https://github.com/stdlib-js/stdlib/pull/16944) _(by SARTHAK)_
 -   [`d241050`](https://github.com/stdlib-js/stdlib/commit/d2410509598677c617c57d320f38472ee691b6b1) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dwax` [(#16945)](https://github.com/stdlib-js/stdlib/pull/16945) _(by SARTHAK)_
 -   [`a11b7cf`](https://github.com/stdlib-js/stdlib/commit/a11b7cf86301559ec2e7490867756e2975820c7d) - **docs:** update examples [(#16967)](https://github.com/stdlib-js/stdlib/pull/16967) _(by stdlib-bot)_
