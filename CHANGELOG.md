@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363)
 -   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340)
 -   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334)
 -   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333)
@@ -1113,6 +1114,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - **feat:** add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363) _(by MJ)_
 -   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - **feat:** add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340) _(by MJ)_
 -   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - **feat:** add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334) _(by MJ)_
 -   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - **feat:** add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333) _(by MJ)_
