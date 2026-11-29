@@ -1109,6 +1109,8 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`d241050`](https://github.com/stdlib-js/stdlib/commit/d2410509598677c617c57d320f38472ee691b6b1) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dwax` [(#16945)](https://github.com/stdlib-js/stdlib/pull/16945) _(by SARTHAK)_
+-   [`a11b7cf`](https://github.com/stdlib-js/stdlib/commit/a11b7cf86301559ec2e7490867756e2975820c7d) - **docs:** update examples [(#16967)](https://github.com/stdlib-js/stdlib/pull/16967) _(by stdlib-bot)_
 -   [`54e5e19`](https://github.com/stdlib-js/stdlib/commit/54e5e19f1764a423b0d34da6280a00b8b235d677) - **docs:** update examples [(#16969)](https://github.com/stdlib-js/stdlib/pull/16969) _(by stdlib-bot)_
 -   [`7414cd8`](https://github.com/stdlib-js/stdlib/commit/7414cd8eb359546ccd2c761c4683e06afda24a80) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/cgemv` [(#16935)](https://github.com/stdlib-js/stdlib/pull/16935) _(by Devansh Patel)_
 -   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
@@ -2381,7 +2383,7 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 32 people contributed to this release. Thank you to the following contributors:
+A total of 33 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Kumar
 -   Aman Singh
@@ -2405,6 +2407,7 @@ A total of 32 people contributed to this release. Thank you to the following con
 -   Philipp Burckhardt
 -   Prashant Kumar Yadav
 -   Rayan Salhab
+-   SARTHAK
 -   Sachin Pangal
 -   Samarth Kolarkar
 -   Shresth Singh
