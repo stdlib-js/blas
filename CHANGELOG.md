@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296)
 -   [`19a6cd0`](https://github.com/stdlib-js/stdlib/commit/19a6cd075592113c1ac1c8fc6abfcda3ec1ee0b6) - add `blas/ext/base/ndarray/dasumpw` [(#16217)](https://github.com/stdlib-js/stdlib/pull/16217)
 -   [`4255354`](https://github.com/stdlib-js/stdlib/commit/42553545771758506a5980f83c6a402ce3658576) - add `blas/ext/base/ndarray/sasumpw` [(#16231)](https://github.com/stdlib-js/stdlib/pull/16231)
 -   [`a169991`](https://github.com/stdlib-js/stdlib/commit/a169991c1aa3cb5f1aabd346c3769fe0862eb8da) - add `blas/ext/base/ndarray/dapxsumkbn` [(#16434)](https://github.com/stdlib-js/stdlib/pull/16434)
@@ -1109,6 +1110,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - **feat:** add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296) _(by MJ, Athan Reines)_
 -   [`54378ea`](https://github.com/stdlib-js/stdlib/commit/54378ea4e13473a3d2f6d6d78ac1a7e9cd6253dd) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/daxpb` [(#16936)](https://github.com/stdlib-js/stdlib/pull/16936) _(by SARTHAK)_
 -   [`755a186`](https://github.com/stdlib-js/stdlib/commit/755a1861ba104664b04d807fb2b9c64e3a02b4a7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/saxpb` [(#16944)](https://github.com/stdlib-js/stdlib/pull/16944) _(by SARTHAK)_
 -   [`d241050`](https://github.com/stdlib-js/stdlib/commit/d2410509598677c617c57d320f38472ee691b6b1) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dwax` [(#16945)](https://github.com/stdlib-js/stdlib/pull/16945) _(by SARTHAK)_
