@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334)
 -   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333)
 -   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296)
 -   [`19a6cd0`](https://github.com/stdlib-js/stdlib/commit/19a6cd075592113c1ac1c8fc6abfcda3ec1ee0b6) - add `blas/ext/base/ndarray/dasumpw` [(#16217)](https://github.com/stdlib-js/stdlib/pull/16217)
@@ -1111,6 +1112,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - **feat:** add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334) _(by MJ)_
 -   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - **feat:** add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333) _(by MJ)_
 -   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - **feat:** add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296) _(by MJ, Athan Reines)_
 -   [`54378ea`](https://github.com/stdlib-js/stdlib/commit/54378ea4e13473a3d2f6d6d78ac1a7e9cd6253dd) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/daxpb` [(#16936)](https://github.com/stdlib-js/stdlib/pull/16936) _(by SARTHAK)_
