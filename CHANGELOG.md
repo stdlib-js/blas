@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-08)
+## Unreleased (2026-12-09)
 
 <section class="features">
 
@@ -1114,6 +1114,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
 -   [`6a8ac90`](https://github.com/stdlib-js/stdlib/commit/6a8ac90042ac70722570617acf4485d9da6db801) - **docs:** update examples [(#17062)](https://github.com/stdlib-js/stdlib/pull/17062) _(by stdlib-bot)_
 -   [`4118ff5`](https://github.com/stdlib-js/stdlib/commit/4118ff52e61c88bf6fa0259d8fde3f84853690cf) - **refactor:** use `constants/float64/nan` in `blas/base/dcabs1` [(#17076)](https://github.com/stdlib-js/stdlib/pull/17076) _(by Arnav Arya, Philipp Burckhardt)_
 -   [`f129080`](https://github.com/stdlib-js/stdlib/commit/f129080b302eed7102e144acd725d9af897e11fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ctriu` [(#17042)](https://github.com/stdlib-js/stdlib/pull/17042) _(by UJJWAL RAJ, Athan Reines)_
