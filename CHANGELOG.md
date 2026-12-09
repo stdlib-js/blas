@@ -1114,6 +1114,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`9fd7141`](https://github.com/stdlib-js/stdlib/commit/9fd7141c904885b962e0d56d5521b1e2e1ac4b5e) - **refactor:** use `constants/float32/nan` in `blas/base/scabs1` [(#17267)](https://github.com/stdlib-js/stdlib/pull/17267) _(by AP2203)_
 -   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
 -   [`6a8ac90`](https://github.com/stdlib-js/stdlib/commit/6a8ac90042ac70722570617acf4485d9da6db801) - **docs:** update examples [(#17062)](https://github.com/stdlib-js/stdlib/pull/17062) _(by stdlib-bot)_
 -   [`4118ff5`](https://github.com/stdlib-js/stdlib/commit/4118ff52e61c88bf6fa0259d8fde3f84853690cf) - **refactor:** use `constants/float64/nan` in `blas/base/dcabs1` [(#17076)](https://github.com/stdlib-js/stdlib/pull/17076) _(by Arnav Arya, Philipp Burckhardt)_
@@ -2401,8 +2402,9 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 35 people contributed to this release. Thank you to the following contributors:
+A total of 36 people contributed to this release. Thank you to the following contributors:
 
+-   AP2203
 -   Aditya Kumar
 -   Aman Singh
 -   Arjan-P
