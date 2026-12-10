@@ -1114,6 +1114,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`ae61fb2`](https://github.com/stdlib-js/stdlib/commit/ae61fb25fb7270ac786b2627efdf27b228eb055b) - **build:** restore `{{YEAR}}` copyright substitution in `@stdlib/blas/base/wasm` build scripts [(#14421)](https://github.com/stdlib-js/stdlib/pull/14421) _(by Philipp Burckhardt)_
 -   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
 -   [`9fd7141`](https://github.com/stdlib-js/stdlib/commit/9fd7141c904885b962e0d56d5521b1e2e1ac4b5e) - **refactor:** use `constants/float32/nan` in `blas/base/scabs1` [(#17267)](https://github.com/stdlib-js/stdlib/pull/17267) _(by AP2203)_
 -   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
