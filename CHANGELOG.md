@@ -1114,6 +1114,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`5cf75e3`](https://github.com/stdlib-js/stdlib/commit/5cf75e3d6ebd90a807f75367a312cf2c25b8085a) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrmv` [(#17197)](https://github.com/stdlib-js/stdlib/pull/17197) _(by Aryan Sachin, Athan Reines)_
 -   [`70f6240`](https://github.com/stdlib-js/stdlib/commit/70f6240c53de4e92cee530ee1977f2d87e7ff066) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/gaxpy` [(#17135)](https://github.com/stdlib-js/stdlib/pull/17135) _(by Debojit Dey)_
 -   [`9229aca`](https://github.com/stdlib-js/stdlib/commit/9229aca865b34717700ccec6f06e9c99d4286495) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnancount` [(#17164)](https://github.com/stdlib-js/stdlib/pull/17164) _(by Arnav Arya, Athan Reines)_
 -   [`f3e9a08`](https://github.com/stdlib-js/stdlib/commit/f3e9a0877b1a3a163b7e4e7f14d722c47962d6b8) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnanasum` [(#17158)](https://github.com/stdlib-js/stdlib/pull/17158) _(by Arnav Arya, Athan Reines)_
