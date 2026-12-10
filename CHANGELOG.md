@@ -1114,6 +1114,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`f3e9a08`](https://github.com/stdlib-js/stdlib/commit/f3e9a0877b1a3a163b7e4e7f14d722c47962d6b8) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnanasum` [(#17158)](https://github.com/stdlib-js/stdlib/pull/17158) _(by Arnav Arya, Athan Reines)_
 -   [`3d739f3`](https://github.com/stdlib-js/stdlib/commit/3d739f3adcd3118e8eccb36b71e516267b2a883f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/caxpb` [(#17261)](https://github.com/stdlib-js/stdlib/pull/17261) _(by AP2203, Athan Reines)_
 -   [`d57775c`](https://github.com/stdlib-js/stdlib/commit/d57775ce96b35e33e12f337d9c1031c960700875) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/zaxpy` [(#17239)](https://github.com/stdlib-js/stdlib/pull/17239) _(by naman goyal)_
 -   [`ae61fb2`](https://github.com/stdlib-js/stdlib/commit/ae61fb25fb7270ac786b2627efdf27b228eb055b) - **build:** restore `{{YEAR}}` copyright substitution in `@stdlib/blas/base/wasm` build scripts [(#14421)](https://github.com/stdlib-js/stdlib/pull/14421) _(by Philipp Burckhardt)_
