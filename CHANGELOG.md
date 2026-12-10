@@ -1114,6 +1114,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`d57775c`](https://github.com/stdlib-js/stdlib/commit/d57775ce96b35e33e12f337d9c1031c960700875) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/zaxpy` [(#17239)](https://github.com/stdlib-js/stdlib/pull/17239) _(by naman goyal)_
 -   [`ae61fb2`](https://github.com/stdlib-js/stdlib/commit/ae61fb25fb7270ac786b2627efdf27b228eb055b) - **build:** restore `{{YEAR}}` copyright substitution in `@stdlib/blas/base/wasm` build scripts [(#14421)](https://github.com/stdlib-js/stdlib/pull/14421) _(by Philipp Burckhardt)_
 -   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
 -   [`9fd7141`](https://github.com/stdlib-js/stdlib/commit/9fd7141c904885b962e0d56d5521b1e2e1ac4b5e) - **refactor:** use `constants/float32/nan` in `blas/base/scabs1` [(#17267)](https://github.com/stdlib-js/stdlib/pull/17267) _(by AP2203)_
@@ -2404,7 +2405,7 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 36 people contributed to this release. Thank you to the following contributors:
+A total of 37 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -2440,6 +2441,7 @@ A total of 36 people contributed to this release. Thank you to the following con
 -   Ujjwal Verma
 -   anee3
 -   mantrapatel05
+-   naman goyal
 -   pragyan shankar
 -   titanniya542-spec
 
