@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`28b3301`](https://github.com/stdlib-js/stdlib/commit/28b3301831b7dc31d3f382bb27b99b9a391cd6fb) - add `blas/ext/base/ndarray/dnancount` [(#16504)](https://github.com/stdlib-js/stdlib/pull/16504)
 -   [`26c0d6c`](https://github.com/stdlib-js/stdlib/commit/26c0d6c62bc0a45603fcec8245bf02f32429bd3d) - add `blas/ext/base/ndarray/zcartesian-product` [(#16546)](https://github.com/stdlib-js/stdlib/pull/16546)
 -   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363)
 -   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340)
@@ -1115,6 +1116,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`28b3301`](https://github.com/stdlib-js/stdlib/commit/28b3301831b7dc31d3f382bb27b99b9a391cd6fb) - **feat:** add `blas/ext/base/ndarray/dnancount` [(#16504)](https://github.com/stdlib-js/stdlib/pull/16504) _(by Atharva Patange)_
 -   [`26c0d6c`](https://github.com/stdlib-js/stdlib/commit/26c0d6c62bc0a45603fcec8245bf02f32429bd3d) - **feat:** add `blas/ext/base/ndarray/zcartesian-product` [(#16546)](https://github.com/stdlib-js/stdlib/pull/16546) _(by MJ)_
 -   [`670829e`](https://github.com/stdlib-js/stdlib/commit/670829ed7daca26ed4d1b1aef0cc64fbc44450dd) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dsyr2` [(#17163)](https://github.com/stdlib-js/stdlib/pull/17163) _(by Aryan Sachin, Athan Reines)_
 -   [`9b24536`](https://github.com/stdlib-js/stdlib/commit/9b24536f2743e172650ed8466b96afc6a840ffed) - **docs:** update examples [(#17325)](https://github.com/stdlib-js/stdlib/pull/17325) _(by stdlib-bot)_
