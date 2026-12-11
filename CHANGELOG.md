@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`0b645fb`](https://github.com/stdlib-js/stdlib/commit/0b645fb1cd6af1ceced141e4c659bfa3c6911295) - add `blas/ext/base/ndarray/gasumpw` [(#17207)](https://github.com/stdlib-js/stdlib/pull/17207)
 -   [`0af4560`](https://github.com/stdlib-js/stdlib/commit/0af45601a9a6ae5ac9b2ca150d99dbaf1acf232f) - add `blas/ext/base/ndarray/gapxsum` [(#16500)](https://github.com/stdlib-js/stdlib/pull/16500)
 -   [`25e8969`](https://github.com/stdlib-js/stdlib/commit/25e89694c68bc7c941ec225965296c9729e21188) - add `blas/ext/base/ndarray/snancount` [(#16526)](https://github.com/stdlib-js/stdlib/pull/16526)
 -   [`28b3301`](https://github.com/stdlib-js/stdlib/commit/28b3301831b7dc31d3f382bb27b99b9a391cd6fb) - add `blas/ext/base/ndarray/dnancount` [(#16504)](https://github.com/stdlib-js/stdlib/pull/16504)
@@ -1118,6 +1119,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`0b645fb`](https://github.com/stdlib-js/stdlib/commit/0b645fb1cd6af1ceced141e4c659bfa3c6911295) - **feat:** add `blas/ext/base/ndarray/gasumpw` [(#17207)](https://github.com/stdlib-js/stdlib/pull/17207) _(by Atharva Patange, Athan Reines)_
 -   [`0af4560`](https://github.com/stdlib-js/stdlib/commit/0af45601a9a6ae5ac9b2ca150d99dbaf1acf232f) - **feat:** add `blas/ext/base/ndarray/gapxsum` [(#16500)](https://github.com/stdlib-js/stdlib/pull/16500) _(by Atharva Patange, Athan Reines)_
 -   [`25e8969`](https://github.com/stdlib-js/stdlib/commit/25e89694c68bc7c941ec225965296c9729e21188) - **feat:** add `blas/ext/base/ndarray/snancount` [(#16526)](https://github.com/stdlib-js/stdlib/pull/16526) _(by Atharva Patange)_
 -   [`28b3301`](https://github.com/stdlib-js/stdlib/commit/28b3301831b7dc31d3f382bb27b99b9a391cd6fb) - **feat:** add `blas/ext/base/ndarray/dnancount` [(#16504)](https://github.com/stdlib-js/stdlib/pull/16504) _(by Atharva Patange)_
