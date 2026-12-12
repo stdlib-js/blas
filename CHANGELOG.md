@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`21f283f`](https://github.com/stdlib-js/stdlib/commit/21f283fc9e83abe6f2cb8ed0cd588c240cad0c81) - add `blas/ext/base/ndarray/drrss` [(#17365)](https://github.com/stdlib-js/stdlib/pull/17365)
 -   [`6842925`](https://github.com/stdlib-js/stdlib/commit/6842925643c30957f1006a287a49b932e8393554) - add `blas/ext/base/ndarray/ssortsh` [(#16468)](https://github.com/stdlib-js/stdlib/pull/16468)
 -   [`9b1e7a7`](https://github.com/stdlib-js/stdlib/commit/9b1e7a781bcef3d02c651e21e74a2e11a4c17732) - add `blas/ext/base/ndarray/gsortsh` [(#16469)](https://github.com/stdlib-js/stdlib/pull/16469)
 -   [`19acda5`](https://github.com/stdlib-js/stdlib/commit/19acda5cad1d966127b5f536cd7f627347ff81c2) - add `blas/ext/base/ndarray/ssortins` [(#16431)](https://github.com/stdlib-js/stdlib/pull/16431)
@@ -1128,6 +1129,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`21f283f`](https://github.com/stdlib-js/stdlib/commit/21f283fc9e83abe6f2cb8ed0cd588c240cad0c81) - **feat:** add `blas/ext/base/ndarray/drrss` [(#17365)](https://github.com/stdlib-js/stdlib/pull/17365) _(by Debojit Dey)_
 -   [`6842925`](https://github.com/stdlib-js/stdlib/commit/6842925643c30957f1006a287a49b932e8393554) - **feat:** add `blas/ext/base/ndarray/ssortsh` [(#16468)](https://github.com/stdlib-js/stdlib/pull/16468) _(by MJ, Athan Reines)_
 -   [`9b1e7a7`](https://github.com/stdlib-js/stdlib/commit/9b1e7a781bcef3d02c651e21e74a2e11a4c17732) - **feat:** add `blas/ext/base/ndarray/gsortsh` [(#16469)](https://github.com/stdlib-js/stdlib/pull/16469) _(by MJ, Athan Reines)_
 -   [`19acda5`](https://github.com/stdlib-js/stdlib/commit/19acda5cad1d966127b5f536cd7f627347ff81c2) - **feat:** add `blas/ext/base/ndarray/ssortins` [(#16431)](https://github.com/stdlib-js/stdlib/pull/16431) _(by MJ)_
