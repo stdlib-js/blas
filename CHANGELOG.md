@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`f829f44`](https://github.com/stdlib-js/stdlib/commit/f829f449d43de5794143acf66bbec908149fcef5) - add C implementation for `blas/ext/base/ndarray/swxdy` [(#16187)](https://github.com/stdlib-js/stdlib/pull/16187)
 -   [`af43604`](https://github.com/stdlib-js/stdlib/commit/af436049f043a14b86b6722d17014440b772b41b) - add C implementation for `blas/ext/base/ndarray/dxmy` [(#14741)](https://github.com/stdlib-js/stdlib/pull/14741)
 -   [`8fbabbc`](https://github.com/stdlib-js/stdlib/commit/8fbabbcc8373ae69278c43362baef4dae228de2d) - add C implementation for `blas/ext/base/ndarray/dxsy` [(#14813)](https://github.com/stdlib-js/stdlib/pull/14813)
 -   [`ce67fa8`](https://github.com/stdlib-js/stdlib/commit/ce67fa8859063ad2aee9f8ef0c361d5e88752a9f) - add C implementation for `blas/ext/base/ndarray/sxdy` [(#14821)](https://github.com/stdlib-js/stdlib/pull/14821)
@@ -1133,6 +1134,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`f829f44`](https://github.com/stdlib-js/stdlib/commit/f829f449d43de5794143acf66bbec908149fcef5) - **feat:** add C implementation for `blas/ext/base/ndarray/swxdy` [(#16187)](https://github.com/stdlib-js/stdlib/pull/16187) _(by MJ)_
 -   [`af43604`](https://github.com/stdlib-js/stdlib/commit/af436049f043a14b86b6722d17014440b772b41b) - **feat:** add C implementation for `blas/ext/base/ndarray/dxmy` [(#14741)](https://github.com/stdlib-js/stdlib/pull/14741) _(by Arjan-P, Athan Reines, Aryan Sharma)_
 -   [`8fbabbc`](https://github.com/stdlib-js/stdlib/commit/8fbabbcc8373ae69278c43362baef4dae228de2d) - **feat:** add C implementation for `blas/ext/base/ndarray/dxsy` [(#14813)](https://github.com/stdlib-js/stdlib/pull/14813) _(by Arjan-P, Athan Reines)_
 -   [`ce67fa8`](https://github.com/stdlib-js/stdlib/commit/ce67fa8859063ad2aee9f8ef0c361d5e88752a9f) - **feat:** add C implementation for `blas/ext/base/ndarray/sxdy` [(#14821)](https://github.com/stdlib-js/stdlib/pull/14821) _(by Arjan-P)_
