@@ -1123,7 +1123,6 @@ A total of 7 issues were closed in this release:
 
 <details>
 
--   [`40b2f0e`](https://github.com/stdlib-js/stdlib/commit/40b2f0eb1b06b96766d7dff72aa118cf3bee5f1c) - **docs:** update examples [(#17389)](https://github.com/stdlib-js/stdlib/pull/17389) _(by stdlib-bot)_
 -   [`fcd71a1`](https://github.com/stdlib-js/stdlib/commit/fcd71a180de0f47970e9a6599724f7baaf18a5e3) - **docs:** update examples [(#17390)](https://github.com/stdlib-js/stdlib/pull/17390) _(by stdlib-bot)_
 -   [`a1df01c`](https://github.com/stdlib-js/stdlib/commit/a1df01c0cc54ec24ce6ad37cfbb0130c4ec0a000) - **feat:** add `blas/ext/base/ndarray/gcartesian-product` [(#16506)](https://github.com/stdlib-js/stdlib/pull/16506) _(by MJ, Athan Reines)_
 -   [`2bf731a`](https://github.com/stdlib-js/stdlib/commit/2bf731a9632b49b074c703e7fb555c7a77a8fec6) - **feat:** add `blas/ext/base/ndarray/znancount` [(#16530)](https://github.com/stdlib-js/stdlib/pull/16530) _(by Atharva Patange)_
