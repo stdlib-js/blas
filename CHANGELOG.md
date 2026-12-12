@@ -1139,6 +1139,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`7ffbb0a`](https://github.com/stdlib-js/stdlib/commit/7ffbb0a1303df357f731bee83e2481115b73a0fa) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dfirst-index-equal` [(#17413)](https://github.com/stdlib-js/stdlib/pull/17413) _(by Aniket Rana)_
 -   [`1e12597`](https://github.com/stdlib-js/stdlib/commit/1e12597e2e29532cf9dbae900276e01e029ec37f) - **feat:** add `blas/ext/base/gwaxpby` [(#16422)](https://github.com/stdlib-js/stdlib/pull/16422) _(by Karan Anand, Athan Reines)_
 -   [`8375ca3`](https://github.com/stdlib-js/stdlib/commit/8375ca32a753bdf74e7824678075ef30ea84b057) - **chore:** clean-up [(#17414)](https://github.com/stdlib-js/stdlib/pull/17414) _(by Philipp Burckhardt)_
 -   [`e30ebb0`](https://github.com/stdlib-js/stdlib/commit/e30ebb0895102a47a72b802f5fa942943f2994af) - **feat:** add `blas/ext/base/ndarray/gevery` [(#17355)](https://github.com/stdlib-js/stdlib/pull/17355) _(by Atharva Patange)_
