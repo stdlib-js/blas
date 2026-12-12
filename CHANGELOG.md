@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`a1df01c`](https://github.com/stdlib-js/stdlib/commit/a1df01c0cc54ec24ce6ad37cfbb0130c4ec0a000) - add `blas/ext/base/ndarray/gcartesian-product` [(#16506)](https://github.com/stdlib-js/stdlib/pull/16506)
 -   [`2bf731a`](https://github.com/stdlib-js/stdlib/commit/2bf731a9632b49b074c703e7fb555c7a77a8fec6) - add `blas/ext/base/ndarray/znancount` [(#16530)](https://github.com/stdlib-js/stdlib/pull/16530)
 -   [`c1483d3`](https://github.com/stdlib-js/stdlib/commit/c1483d319ba559da872d56932f368b5f06cc0795) - add `blas/ext/base/ndarray/sapxsum` [(#16492)](https://github.com/stdlib-js/stdlib/pull/16492)
 -   [`59eae82`](https://github.com/stdlib-js/stdlib/commit/59eae82502459f1379a2e785ed3640e3a711185b) - add `blas/ext/base/ndarray/gcartesian-square` [(#16525)](https://github.com/stdlib-js/stdlib/pull/16525)
@@ -1122,6 +1123,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`a1df01c`](https://github.com/stdlib-js/stdlib/commit/a1df01c0cc54ec24ce6ad37cfbb0130c4ec0a000) - **feat:** add `blas/ext/base/ndarray/gcartesian-product` [(#16506)](https://github.com/stdlib-js/stdlib/pull/16506) _(by MJ, Athan Reines)_
 -   [`2bf731a`](https://github.com/stdlib-js/stdlib/commit/2bf731a9632b49b074c703e7fb555c7a77a8fec6) - **feat:** add `blas/ext/base/ndarray/znancount` [(#16530)](https://github.com/stdlib-js/stdlib/pull/16530) _(by Atharva Patange)_
 -   [`c1483d3`](https://github.com/stdlib-js/stdlib/commit/c1483d319ba559da872d56932f368b5f06cc0795) - **feat:** add `blas/ext/base/ndarray/sapxsum` [(#16492)](https://github.com/stdlib-js/stdlib/pull/16492) _(by Atharva Patange, Athan Reines)_
 -   [`59eae82`](https://github.com/stdlib-js/stdlib/commit/59eae82502459f1379a2e785ed3640e3a711185b) - **feat:** add `blas/ext/base/ndarray/gcartesian-square` [(#16525)](https://github.com/stdlib-js/stdlib/pull/16525) _(by MJ)_
