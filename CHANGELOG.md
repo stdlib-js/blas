@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`ad957f0`](https://github.com/stdlib-js/stdlib/commit/ad957f0000a65fe2bb647b0745cfd63344be6d0b) - add C implementation for `blas/ext/base/ndarray/dapx` [(#16205)](https://github.com/stdlib-js/stdlib/pull/16205)
 -   [`21f283f`](https://github.com/stdlib-js/stdlib/commit/21f283fc9e83abe6f2cb8ed0cd588c240cad0c81) - add `blas/ext/base/ndarray/drrss` [(#17365)](https://github.com/stdlib-js/stdlib/pull/17365)
 -   [`6842925`](https://github.com/stdlib-js/stdlib/commit/6842925643c30957f1006a287a49b932e8393554) - add `blas/ext/base/ndarray/ssortsh` [(#16468)](https://github.com/stdlib-js/stdlib/pull/16468)
 -   [`9b1e7a7`](https://github.com/stdlib-js/stdlib/commit/9b1e7a781bcef3d02c651e21e74a2e11a4c17732) - add `blas/ext/base/ndarray/gsortsh` [(#16469)](https://github.com/stdlib-js/stdlib/pull/16469)
@@ -1129,6 +1130,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`ad957f0`](https://github.com/stdlib-js/stdlib/commit/ad957f0000a65fe2bb647b0745cfd63344be6d0b) - **feat:** add C implementation for `blas/ext/base/ndarray/dapx` [(#16205)](https://github.com/stdlib-js/stdlib/pull/16205) _(by MJ)_
 -   [`21f283f`](https://github.com/stdlib-js/stdlib/commit/21f283fc9e83abe6f2cb8ed0cd588c240cad0c81) - **feat:** add `blas/ext/base/ndarray/drrss` [(#17365)](https://github.com/stdlib-js/stdlib/pull/17365) _(by Debojit Dey)_
 -   [`6842925`](https://github.com/stdlib-js/stdlib/commit/6842925643c30957f1006a287a49b932e8393554) - **feat:** add `blas/ext/base/ndarray/ssortsh` [(#16468)](https://github.com/stdlib-js/stdlib/pull/16468) _(by MJ, Athan Reines)_
 -   [`9b1e7a7`](https://github.com/stdlib-js/stdlib/commit/9b1e7a781bcef3d02c651e21e74a2e11a4c17732) - **feat:** add `blas/ext/base/ndarray/gsortsh` [(#16469)](https://github.com/stdlib-js/stdlib/pull/16469) _(by MJ, Athan Reines)_
