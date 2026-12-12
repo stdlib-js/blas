@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`af43604`](https://github.com/stdlib-js/stdlib/commit/af436049f043a14b86b6722d17014440b772b41b) - add C implementation for `blas/ext/base/ndarray/dxmy` [(#14741)](https://github.com/stdlib-js/stdlib/pull/14741)
 -   [`8fbabbc`](https://github.com/stdlib-js/stdlib/commit/8fbabbcc8373ae69278c43362baef4dae228de2d) - add C implementation for `blas/ext/base/ndarray/dxsy` [(#14813)](https://github.com/stdlib-js/stdlib/pull/14813)
 -   [`ce67fa8`](https://github.com/stdlib-js/stdlib/commit/ce67fa8859063ad2aee9f8ef0c361d5e88752a9f) - add C implementation for `blas/ext/base/ndarray/sxdy` [(#14821)](https://github.com/stdlib-js/stdlib/pull/14821)
 -   [`ad957f0`](https://github.com/stdlib-js/stdlib/commit/ad957f0000a65fe2bb647b0745cfd63344be6d0b) - add C implementation for `blas/ext/base/ndarray/dapx` [(#16205)](https://github.com/stdlib-js/stdlib/pull/16205)
@@ -1132,6 +1133,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`af43604`](https://github.com/stdlib-js/stdlib/commit/af436049f043a14b86b6722d17014440b772b41b) - **feat:** add C implementation for `blas/ext/base/ndarray/dxmy` [(#14741)](https://github.com/stdlib-js/stdlib/pull/14741) _(by Arjan-P, Athan Reines, Aryan Sharma)_
 -   [`8fbabbc`](https://github.com/stdlib-js/stdlib/commit/8fbabbcc8373ae69278c43362baef4dae228de2d) - **feat:** add C implementation for `blas/ext/base/ndarray/dxsy` [(#14813)](https://github.com/stdlib-js/stdlib/pull/14813) _(by Arjan-P, Athan Reines)_
 -   [`ce67fa8`](https://github.com/stdlib-js/stdlib/commit/ce67fa8859063ad2aee9f8ef0c361d5e88752a9f) - **feat:** add C implementation for `blas/ext/base/ndarray/sxdy` [(#14821)](https://github.com/stdlib-js/stdlib/pull/14821) _(by Arjan-P)_
 -   [`ad957f0`](https://github.com/stdlib-js/stdlib/commit/ad957f0000a65fe2bb647b0745cfd63344be6d0b) - **feat:** add C implementation for `blas/ext/base/ndarray/dapx` [(#16205)](https://github.com/stdlib-js/stdlib/pull/16205) _(by MJ)_
@@ -2452,7 +2454,7 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 39 people contributed to this release. Thank you to the following contributors:
+A total of 40 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -2461,6 +2463,7 @@ A total of 39 people contributed to this release. Thank you to the following con
 -   Arjan-P
 -   Arnav Arya
 -   Aryan Sachin
+-   Aryan Sharma
 -   Athan Reines
 -   Atharva Patange
 -   Chirag Anand
