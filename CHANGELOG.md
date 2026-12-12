@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`19acda5`](https://github.com/stdlib-js/stdlib/commit/19acda5cad1d966127b5f536cd7f627347ff81c2) - add `blas/ext/base/ndarray/ssortins` [(#16431)](https://github.com/stdlib-js/stdlib/pull/16431)
 -   [`edbce26`](https://github.com/stdlib-js/stdlib/commit/edbce261b7ea1c71fa58e895edcc22f9d6f1c70d) - add `blas/ext/base/ndarray/gsortins` [(#16472)](https://github.com/stdlib-js/stdlib/pull/16472)
 -   [`d527247`](https://github.com/stdlib-js/stdlib/commit/d527247eb1862ffe558a206c599bbcbe1a2d6e64) - add `blas/ext/base/ndarray/zapx` [(#16387)](https://github.com/stdlib-js/stdlib/pull/16387)
 -   [`a1df01c`](https://github.com/stdlib-js/stdlib/commit/a1df01c0cc54ec24ce6ad37cfbb0130c4ec0a000) - add `blas/ext/base/ndarray/gcartesian-product` [(#16506)](https://github.com/stdlib-js/stdlib/pull/16506)
@@ -1125,6 +1126,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`19acda5`](https://github.com/stdlib-js/stdlib/commit/19acda5cad1d966127b5f536cd7f627347ff81c2) - **feat:** add `blas/ext/base/ndarray/ssortins` [(#16431)](https://github.com/stdlib-js/stdlib/pull/16431) _(by MJ)_
 -   [`edbce26`](https://github.com/stdlib-js/stdlib/commit/edbce261b7ea1c71fa58e895edcc22f9d6f1c70d) - **feat:** add `blas/ext/base/ndarray/gsortins` [(#16472)](https://github.com/stdlib-js/stdlib/pull/16472) _(by MJ)_
 -   [`d527247`](https://github.com/stdlib-js/stdlib/commit/d527247eb1862ffe558a206c599bbcbe1a2d6e64) - **feat:** add `blas/ext/base/ndarray/zapx` [(#16387)](https://github.com/stdlib-js/stdlib/pull/16387) _(by MJ)_
 -   [`40b2f0e`](https://github.com/stdlib-js/stdlib/commit/40b2f0eb1b06b96766d7dff72aa118cf3bee5f1c) - **docs:** update examples [(#17389)](https://github.com/stdlib-js/stdlib/pull/17389) _(by stdlib-bot)_
