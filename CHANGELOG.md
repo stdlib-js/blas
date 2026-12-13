@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236)
 -   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068)
 -   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787)
 -   [`3c4bff3`](https://github.com/stdlib-js/stdlib/commit/3c4bff362d6316066cc5ff9f55b05b8b53c303a0) - add `blas/ext/base/ndarray/dreplicate` [(#16540)](https://github.com/stdlib-js/stdlib/pull/16540)
@@ -1142,6 +1143,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - **feat:** add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236) _(by Sutar Siddhram Kashinath)_
 -   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - **feat:** add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068) _(by Shabareesh Shetty, Athan Reines, Aman Bhansali, Kaustubh Patange)_
 -   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - **feat:** add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787) _(by Gururaj Gurram, Athan Reines, Shabareesh Shetty, Kaustubh Patange)_
 -   [`3988cb8`](https://github.com/stdlib-js/stdlib/commit/3988cb824a02c532a930c6cfa898568267a3728f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
