@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787)
 -   [`3c4bff3`](https://github.com/stdlib-js/stdlib/commit/3c4bff362d6316066cc5ff9f55b05b8b53c303a0) - add `blas/ext/base/ndarray/dreplicate` [(#16540)](https://github.com/stdlib-js/stdlib/pull/16540)
 -   [`1e12597`](https://github.com/stdlib-js/stdlib/commit/1e12597e2e29532cf9dbae900276e01e029ec37f) - add `blas/ext/base/gwaxpby` [(#16422)](https://github.com/stdlib-js/stdlib/pull/16422)
 -   [`e30ebb0`](https://github.com/stdlib-js/stdlib/commit/e30ebb0895102a47a72b802f5fa942943f2994af) - add `blas/ext/base/ndarray/gevery` [(#17355)](https://github.com/stdlib-js/stdlib/pull/17355)
@@ -1140,6 +1141,9 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - **feat:** add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787) _(by Gururaj Gurram, Athan Reines, Shabareesh Shetty, Kaustubh Patange)_
+-   [`3988cb8`](https://github.com/stdlib-js/stdlib/commit/3988cb824a02c532a930c6cfa898568267a3728f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`0814dde`](https://github.com/stdlib-js/stdlib/commit/0814dde581658b5ef3112f3cb16469e390d02529) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`b793352`](https://github.com/stdlib-js/stdlib/commit/b7933521895e700ca780e0a5f9e4632a4b4ee956) - **docs:** update example [(#17427)](https://github.com/stdlib-js/stdlib/pull/17427) _(by stdlib-bot)_
 -   [`3c4bff3`](https://github.com/stdlib-js/stdlib/commit/3c4bff362d6316066cc5ff9f55b05b8b53c303a0) - **feat:** add `blas/ext/base/ndarray/dreplicate` [(#16540)](https://github.com/stdlib-js/stdlib/pull/16540) _(by Sutar Siddhram Kashinath, Athan Reines)_
 -   [`7ffbb0a`](https://github.com/stdlib-js/stdlib/commit/7ffbb0a1303df357f731bee83e2481115b73a0fa) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dfirst-index-equal` [(#17413)](https://github.com/stdlib-js/stdlib/pull/17413) _(by Aniket Rana)_
@@ -2471,7 +2475,7 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 40 people contributed to this release. Thank you to the following contributors:
+A total of 41 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -2503,6 +2507,7 @@ A total of 40 people contributed to this release. Thank you to the following con
 -   SARTHAK
 -   Sachin Pangal
 -   Samarth Kolarkar
+-   Shabareesh Shetty
 -   Shresth Singh
 -   Sutar Siddhram Kashinath
 -   Suyog
