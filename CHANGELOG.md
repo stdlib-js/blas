@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-13)
+## Unreleased (2026-12-14)
 
 <section class="features">
 
 ### Features
 
+-   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409)
 -   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236)
 -   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068)
 -   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787)
@@ -1143,6 +1144,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - **feat:** add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409) _(by Atharva Patange)_
 -   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - **feat:** add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236) _(by Sutar Siddhram Kashinath)_
 -   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - **feat:** add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068) _(by Shabareesh Shetty, Athan Reines, Aman Bhansali, Kaustubh Patange)_
 -   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - **feat:** add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787) _(by Gururaj Gurram, Athan Reines, Shabareesh Shetty, Kaustubh Patange)_
