@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314)
 -   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409)
 -   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236)
 -   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068)
@@ -1144,6 +1145,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - **feat:** add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314) _(by MJ, Athan Reines, Atharva Patange)_
 -   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - **feat:** add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409) _(by Atharva Patange)_
 -   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - **feat:** add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236) _(by Sutar Siddhram Kashinath)_
 -   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - **feat:** add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068) _(by Shabareesh Shetty, Athan Reines, Aman Bhansali, Kaustubh Patange)_
