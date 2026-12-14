@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`29a8025`](https://github.com/stdlib-js/stdlib/commit/29a8025e3aa69b9f44ef7e90d72e5a6c00f06d80) - add `blas/ext/base/ndarray/dnanasumors` [(#16241)](https://github.com/stdlib-js/stdlib/pull/16241)
 -   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314)
 -   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409)
 -   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236)
@@ -1149,6 +1150,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`29a8025`](https://github.com/stdlib-js/stdlib/commit/29a8025e3aa69b9f44ef7e90d72e5a6c00f06d80) - **feat:** add `blas/ext/base/ndarray/dnanasumors` [(#16241)](https://github.com/stdlib-js/stdlib/pull/16241) _(by MJ)_
 -   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb) - **refactor:** update `blas/ext/base/gnannsumkbn` to use separate output arrays [(#17139)](https://github.com/stdlib-js/stdlib/pull/17139) _(by Ujjwal Verma)_
 -   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - **feat:** add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314) _(by MJ, Athan Reines, Atharva Patange)_
 -   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - **feat:** add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409) _(by Atharva Patange)_
