@@ -931,6 +931,10 @@
 
 ### BREAKING CHANGES
 
+-   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
+
 -   [`0ce8ad5`](https://github.com/stdlib-js/stdlib/commit/0ce8ad5383a64891cbb20e5341640bf99a4713f2): add `start` and `end` support
 
     -   Several of the \"fill\" APIs now have `start` and `end` support. To maintain previous behavior, provide additional zero-dimensional ndarrays containing the value `0` and the number of elements, respectively.
@@ -1145,6 +1149,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb) - **refactor:** update `blas/ext/base/gnannsumkbn` to use separate output arrays [(#17139)](https://github.com/stdlib-js/stdlib/pull/17139) _(by Ujjwal Verma)_
 -   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - **feat:** add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314) _(by MJ, Athan Reines, Atharva Patange)_
 -   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - **feat:** add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409) _(by Atharva Patange)_
 -   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - **feat:** add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236) _(by Sutar Siddhram Kashinath)_
