@@ -1152,6 +1152,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`4704826`](https://github.com/stdlib-js/stdlib/commit/47048265f7d130f2859ef3795ec2e89c4b4c9f6c) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dspr` [(#17084)](https://github.com/stdlib-js/stdlib/pull/17084) _(by Aryan Sachin)_
 -   [`f727014`](https://github.com/stdlib-js/stdlib/commit/f7270140e08f223745d7287d05996d79d402b41a) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dgemv` [(#17082)](https://github.com/stdlib-js/stdlib/pull/17082) _(by Aryan Sachin)_
 -   [`3b07b46`](https://github.com/stdlib-js/stdlib/commit/3b07b46cdd80164c58b51ed4d8cdccb8b188dcd9) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dsyr` [(#17091)](https://github.com/stdlib-js/stdlib/pull/17091) _(by Aryan Sachin)_
 -   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - **feat:** add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459) _(by Atharva Patange, Athan Reines, Muhammad Haris)_
