@@ -1152,6 +1152,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`b0469d5`](https://github.com/stdlib-js/stdlib/commit/b0469d5e5862fe7a0d6ff09cc7b16e5b53889d96) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/sgemv` [(#17490)](https://github.com/stdlib-js/stdlib/pull/17490) _(by Atishay Jain)_
 -   [`10a1ca9`](https://github.com/stdlib-js/stdlib/commit/10a1ca9ffb40a72e853a9986227a8de13338c631) - **docs:** use `GenericTensor0D` in `blas/base/ndarray/gger` [(#17505)](https://github.com/stdlib-js/stdlib/pull/17505) _(by Divyansh joshi)_
 -   [`104760b`](https://github.com/stdlib-js/stdlib/commit/104760bf1c015cdb9867ad526e974499c90691f2) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dspmv` [(#17083)](https://github.com/stdlib-js/stdlib/pull/17083) _(by Aryan Sachin)_
 -   [`4704826`](https://github.com/stdlib-js/stdlib/commit/47048265f7d130f2859ef3795ec2e89c4b4c9f6c) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dspr` [(#17084)](https://github.com/stdlib-js/stdlib/pull/17084) _(by Aryan Sachin)_
@@ -2500,7 +2501,7 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 43 people contributed to this release. Thank you to the following contributors:
+A total of 44 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -2513,6 +2514,7 @@ A total of 43 people contributed to this release. Thank you to the following con
 -   Aryan Sharma
 -   Athan Reines
 -   Atharva Patange
+-   Atishay Jain
 -   Chirag Anand
 -   Debojit Dey
 -   Deepanshu-Mehta
