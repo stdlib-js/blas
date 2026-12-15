@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-14)
+## Unreleased (2026-12-15)
 
 <section class="features">
 
 ### Features
 
+-   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459)
 -   [`d5ce28c`](https://github.com/stdlib-js/stdlib/commit/d5ce28c37b05e017b2eeec3bc54c15c2e37a9592) - add `blas/ext/base/ndarray/dnanasum` [(#16256)](https://github.com/stdlib-js/stdlib/pull/16256)
 -   [`29a8025`](https://github.com/stdlib-js/stdlib/commit/29a8025e3aa69b9f44ef7e90d72e5a6c00f06d80) - add `blas/ext/base/ndarray/dnanasumors` [(#16241)](https://github.com/stdlib-js/stdlib/pull/16241)
 -   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314)
@@ -1151,6 +1152,8 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - **feat:** add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459) _(by Atharva Patange, Athan Reines, Muhammad Haris)_
+-   [`c3e81ff`](https://github.com/stdlib-js/stdlib/commit/c3e81ff867794f1794d96772c9914cf4bd6f6fb1) - **docs:** update namespace table of contents [(#17512)](https://github.com/stdlib-js/stdlib/pull/17512) _(by stdlib-bot)_
 -   [`d5ce28c`](https://github.com/stdlib-js/stdlib/commit/d5ce28c37b05e017b2eeec3bc54c15c2e37a9592) - **feat:** add `blas/ext/base/ndarray/dnanasum` [(#16256)](https://github.com/stdlib-js/stdlib/pull/16256) _(by MJ)_
 -   [`29a8025`](https://github.com/stdlib-js/stdlib/commit/29a8025e3aa69b9f44ef7e90d72e5a6c00f06d80) - **feat:** add `blas/ext/base/ndarray/dnanasumors` [(#16241)](https://github.com/stdlib-js/stdlib/pull/16241) _(by MJ)_
 -   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb) - **refactor:** update `blas/ext/base/gnannsumkbn` to use separate output arrays [(#17139)](https://github.com/stdlib-js/stdlib/pull/17139) _(by Ujjwal Verma)_
