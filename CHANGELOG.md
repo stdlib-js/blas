@@ -1152,6 +1152,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`6b51059`](https://github.com/stdlib-js/stdlib/commit/6b510598759ed4cde9e945d34dc0ae1fac8ec780) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`ab16032`](https://github.com/stdlib-js/stdlib/commit/ab160327a838a5844fca50f472fb61d085366e2c) - **docs:** update examples [(#17555)](https://github.com/stdlib-js/stdlib/pull/17555) _(by stdlib-bot)_
 -   [`b0469d5`](https://github.com/stdlib-js/stdlib/commit/b0469d5e5862fe7a0d6ff09cc7b16e5b53889d96) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/sgemv` [(#17490)](https://github.com/stdlib-js/stdlib/pull/17490) _(by Atishay Jain)_
 -   [`10a1ca9`](https://github.com/stdlib-js/stdlib/commit/10a1ca9ffb40a72e853a9986227a8de13338c631) - **docs:** use `GenericTensor0D` in `blas/base/ndarray/gger` [(#17505)](https://github.com/stdlib-js/stdlib/pull/17505) _(by Divyansh joshi)_
