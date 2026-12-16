@@ -1152,6 +1152,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`ef4c6f5`](https://github.com/stdlib-js/stdlib/commit/ef4c6f53dba764a46be2bc58fd3cdd6a098c4cee) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strsv` [(#17486)](https://github.com/stdlib-js/stdlib/pull/17486) _(by Atishay Jain)_
 -   [`ee0e27a`](https://github.com/stdlib-js/stdlib/commit/ee0e27ad9c5317e9128a041016d93b04ff91b0fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrsv` [(#17482)](https://github.com/stdlib-js/stdlib/pull/17482) _(by Atishay Jain)_
 -   [`b6186e7`](https://github.com/stdlib-js/stdlib/commit/b6186e7c2135a559951c2897c2988a2b08807a26) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strmv` [(#17449)](https://github.com/stdlib-js/stdlib/pull/17449) _(by Atishay Jain)_
 -   [`f95903e`](https://github.com/stdlib-js/stdlib/commit/f95903ee2f2f610202cf4d495e0cf6c01cd45732) - **docs:** improve doctests for ndarray instances in `blas/ext/find-last-index` [(#17533)](https://github.com/stdlib-js/stdlib/pull/17533) _(by Deepak Meena)_
