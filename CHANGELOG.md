@@ -1153,6 +1153,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`7fc9d0e`](https://github.com/stdlib-js/stdlib/commit/7fc9d0e8a12e8daf38bd70f92dcfac3795436213) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr2` [(#17595)](https://github.com/stdlib-js/stdlib/pull/17595) _(by Atishay Jain)_
 -   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - **feat:** add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460) _(by Atharva Patange)_
 -   [`4242001`](https://github.com/stdlib-js/stdlib/commit/4242001a02ef0b0c2a34ab618a65490c3b4efddd) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr` [(#17566)](https://github.com/stdlib-js/stdlib/pull/17566) _(by Atishay Jain)_
 -   [`b01469b`](https://github.com/stdlib-js/stdlib/commit/b01469bb136196088e693f28f85788bf7496c2d2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ccopy-within` [(#17586)](https://github.com/stdlib-js/stdlib/pull/17586) _(by Gopal Raj Lohiya)_
