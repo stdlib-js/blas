@@ -1152,6 +1152,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`b01469b`](https://github.com/stdlib-js/stdlib/commit/b01469bb136196088e693f28f85788bf7496c2d2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ccopy-within` [(#17586)](https://github.com/stdlib-js/stdlib/pull/17586) _(by Gopal Raj Lohiya)_
 -   [`11c6610`](https://github.com/stdlib-js/stdlib/commit/11c661074371279cc345949f14fa25c1e84073ca) - **chore:** clean-up [(#17562)](https://github.com/stdlib-js/stdlib/pull/17562) _(by Philipp Burckhardt)_
 -   [`9f28e84`](https://github.com/stdlib-js/stdlib/commit/9f28e840cbe5e3b6799303cf908c7e6befe4ffcf) - **docs:** update example [(#17589)](https://github.com/stdlib-js/stdlib/pull/17589) _(by stdlib-bot)_
 -   [`6c54f97`](https://github.com/stdlib-js/stdlib/commit/6c54f97da5104cb880e019abe5f273835fc7295f) - **docs:** update example [(#17590)](https://github.com/stdlib-js/stdlib/pull/17590) _(by stdlib-bot)_
@@ -2514,7 +2515,7 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 46 people contributed to this release. Thank you to the following contributors:
+A total of 47 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -2536,6 +2537,7 @@ A total of 46 people contributed to this release. Thank you to the following con
 -   Divit Jain
 -   Divyansh joshi
 -   Divyanshu
+-   Gopal Raj Lohiya
 -   Gururaj Gurram
 -   Ippili Chinmayi
 -   JoyBoy
