@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`1dd8ccf`](https://github.com/stdlib-js/stdlib/commit/1dd8ccf6ccb43eb52b904f81daebd13b9df782e5) - add `blas/ext/base/sindex-of-greater-than-equal-sorted` [(#15960)](https://github.com/stdlib-js/stdlib/pull/15960)
 -   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059)
 -   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131)
 -   [`6f8eca3`](https://github.com/stdlib-js/stdlib/commit/6f8eca3fb226cb825f82ed17fb31de416adf593e) - add `blas/ext/base/dindex-of-less-than-equal-sorted` [(#16045)](https://github.com/stdlib-js/stdlib/pull/16045)
@@ -1171,6 +1172,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`1dd8ccf`](https://github.com/stdlib-js/stdlib/commit/1dd8ccf6ccb43eb52b904f81daebd13b9df782e5) - **feat:** add `blas/ext/base/sindex-of-greater-than-equal-sorted` [(#15960)](https://github.com/stdlib-js/stdlib/pull/15960) _(by Sachin Pangal)_
 -   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - **feat:** add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059) _(by Sutar Siddhram Kashinath, Ujjwal Verma)_
 -   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - **feat:** add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131) _(by Sutar Siddhram Kashinath, Atharva Patange)_
 -   [`6f8eca3`](https://github.com/stdlib-js/stdlib/commit/6f8eca3fb226cb825f82ed17fb31de416adf593e) - **feat:** add `blas/ext/base/dindex-of-less-than-equal-sorted` [(#16045)](https://github.com/stdlib-js/stdlib/pull/16045) _(by Sachin Pangal)_
