@@ -36,21 +36,18 @@ limitations under the License.
 var dnannsumors = require( '@stdlib/blas/ext/base/dnannsumors' );
 ```
 
-#### dnannsumors( N, x, strideX, sum, count )
+#### dnannsumors( N, x, strideX, out, strideOut )
 
 Computes the sum of double-precision floating-point strided array elements, ignoring `NaN` values and using ordinary recursive summation.
 
 ```javascript
 var Float64Array = require( '@stdlib/array/float64' );
-var Int32Array = require( '@stdlib/array/int32' );
 
 var x = new Float64Array( [ 1.0, -2.0, NaN, 2.0 ] );
-var sum = new Float64Array( 1 );
-var count = new Int32Array( 1 );
+var out = new Float64Array( 2 );
 
-dnannsumors( x.length, x, 1, sum, count );
-// sum => <Float64Array>[ 1.0 ]
-// count => <Int32Array>[ 3 ]
+var v = dnannsumors( x.length, x, 1, out, 1 );
+// returns <Float64Array>[ 1.0, 3 ]
 ```
 
 The function has the following parameters:
@@ -58,22 +55,19 @@ The function has the following parameters:
 -   **N**: number of indexed elements.
 -   **x**: input [`Float64Array`][@stdlib/array/float64].
 -   **strideX**: stride length for `x`.
--   **sum**: [`Float64Array`][@stdlib/array/float64] containing a single element which is overwritten by the sum.
--   **count**: [`Int32Array`][@stdlib/array/int32] containing a single element which is overwritten by the number of non-NaN elements.
+-   **out**: output [`Float64Array`][@stdlib/array/float64] whose first element is the sum and whose second element is the number of non-NaN elements.
+-   **strideOut**: stride length for `out`.
 
 The `N` and stride parameters determine which elements are accessed at runtime. For example, to compute the sum of every other element:
 
 ```javascript
 var Float64Array = require( '@stdlib/array/float64' );
-var Int32Array = require( '@stdlib/array/int32' );
 
 var x = new Float64Array( [ 1.0, 2.0, NaN, -7.0, NaN, 3.0, 4.0, 2.0 ] );
-var sum = new Float64Array( 1 );
-var count = new Int32Array( 1 );
+var out = new Float64Array( 2 );
 
-dnannsumors( 4, x, 2, sum, count );
-// sum => <Float64Array>[ 5.0 ]
-// count => <Int32Array>[ 2 ]
+var v = dnannsumors( 4, x, 2, out, 1 );
+// returns <Float64Array>[ 5.0, 2 ]
 ```
 
 Note that indexing is relative to the first index. To introduce an offset, use [`typed array`][mdn-typed-array] views.
@@ -82,59 +76,46 @@ Note that indexing is relative to the first index. To introduce an offset, use [
 
 ```javascript
 var Float64Array = require( '@stdlib/array/float64' );
-var Int32Array = require( '@stdlib/array/int32' );
 
 var x0 = new Float64Array( [ 2.0, 1.0, NaN, -2.0, -2.0, 2.0, 3.0, 4.0 ] );
 var x1 = new Float64Array( x0.buffer, x0.BYTES_PER_ELEMENT*1 ); // start at 2nd element
 
-var sum = new Float64Array( 1 );
-var count = new Int32Array( 1 );
+var out0 = new Float64Array( 4 );
+var out1 = new Float64Array( out0.buffer, out0.BYTES_PER_ELEMENT*2 ); // start at 3rd element
 
-dnannsumors( 4, x1, 2, sum, count );
-// sum => <Float64Array>[ 5.0 ]
-// count => <Int32Array>[ 4 ]
+var v = dnannsumors( 4, x1, 2, out1, 1 );
+// returns <Float64Array>[ 5.0, 4 ]
 ```
 
-<!-- lint disable maximum-heading-length -->
-
-#### dnannsumors.ndarray( N, x, strideX, offsetX, sum, offsetSum, count, offsetCount )
-
-<!-- lint enable maximum-heading-length -->
+#### dnannsumors.ndarray( N, x, strideX, offsetX, out, strideOut, offsetOut )
 
 Computes the sum of double-precision floating-point strided array elements, ignoring `NaN` values and using ordinary recursive summation and alternative indexing semantics.
 
 ```javascript
 var Float64Array = require( '@stdlib/array/float64' );
-var Int32Array = require( '@stdlib/array/int32' );
 
 var x = new Float64Array( [ 1.0, -2.0, NaN, 2.0 ] );
-var sum = new Float64Array( 1 );
-var count = new Int32Array( 1 );
+var out = new Float64Array( 2 );
 
-dnannsumors.ndarray( x.length, x, 1, 0, sum, 0, count, 0 );
-// sum => <Float64Array>[ 1.0 ]
-// count => <Int32Array>[ 3 ]
+var v = dnannsumors.ndarray( x.length, x, 1, 0, out, 1, 0 );
+// returns <Float64Array>[ 1.0, 3 ]
 ```
 
 The function has the following additional parameters:
 
 -   **offsetX**: starting index for `x`.
--   **offsetSum**: index of the element in `sum`.
--   **offsetCount**: index of the element in `count`.
+-   **offsetOut**: starting index for `out`.
 
 While [`typed array`][mdn-typed-array] views mandate a view offset based on the underlying buffer, the offset parameters support indexing semantics based on starting indices. For example, to calculate the sum of every other element starting from the second element:
 
 ```javascript
 var Float64Array = require( '@stdlib/array/float64' );
-var Int32Array = require( '@stdlib/array/int32' );
 
 var x = new Float64Array( [ 2.0, 1.0, NaN, -2.0, -2.0, 2.0, 3.0, 4.0 ] );
-var sum = new Float64Array( 2 );
-var count = new Int32Array( 3 );
+var out = new Float64Array( 4 );
 
-dnannsumors.ndarray( 4, x, 2, 1, sum, 1, count, 2 );
-// sum => <Float64Array>[ 0.0, 5.0 ]
-// count => <Int32Array>[ 0, 0, 4 ]
+var v = dnannsumors.ndarray( 4, x, 2, 1, out, 2, 1 );
+// returns <Float64Array>[ 0.0, 5.0, 0.0, 4 ]
 ```
 
 </section>
@@ -145,7 +126,7 @@ dnannsumors.ndarray( 4, x, 2, 1, sum, 1, count, 2 );
 
 ## Notes
 
--   If `N <= 0`, both functions set the sum to `0.0` and the number of non-NaN elements to `0`.
+-   If `N <= 0`, both functions return a sum equal to `0.0`.
 -   Ordinary recursive summation (i.e., a "simple" sum) is performant, but can incur significant numerical error. If performance is paramount and error tolerated, using ordinary recursive summation is acceptable; in all other cases, exercise due caution.
 
 </section>
@@ -162,7 +143,7 @@ dnannsumors.ndarray( 4, x, 2, 1, sum, 1, count, 2 );
 var discreteUniform = require( '@stdlib/random/base/discrete-uniform' );
 var bernoulli = require( '@stdlib/random/base/bernoulli' );
 var Float64Array = require( '@stdlib/array/float64' );
-var Int32Array = require( '@stdlib/array/int32' );
+
 var filledarrayBy = require( '@stdlib/array/filled-by' );
 var dnannsumors = require( '@stdlib/blas/ext/base/dnannsumors' );
 
@@ -176,11 +157,9 @@ function rand() {
 var x = filledarrayBy( 10, 'float64', rand );
 console.log( x );
 
-var sum = new Float64Array( 1 );
-var count = new Int32Array( 1 );
-dnannsumors( x.length, x, 1, sum, count );
-console.log( sum );
-console.log( count );
+var out = new Float64Array( 2 );
+dnannsumors( x.length, x, 1, out, 1 );
+console.log( out );
 ```
 
 </section>
@@ -336,8 +315,6 @@ int main( void ) {
 <section class="links">
 
 [@stdlib/array/float64]: https://github.com/stdlib-js/array-float64
-
-[@stdlib/array/int32]: https://github.com/stdlib-js/array-int32
 
 [mdn-typed-array]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray
 

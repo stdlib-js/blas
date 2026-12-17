@@ -25,7 +25,6 @@ var bench = require( '@stdlib/bench' );
 var uniform = require( '@stdlib/random/base/uniform' );
 var bernoulli = require( '@stdlib/random/base/bernoulli' );
 var Float64Array = require( '@stdlib/array/float64' );
-var Int32Array = require( '@stdlib/array/int32' );
 var filledarrayBy = require( '@stdlib/array/filled-by' );
 var isnan = require( '@stdlib/math/base/assert/is-nan' );
 var pow = require( '@stdlib/math/base/special/pow' );
@@ -65,9 +64,9 @@ function rand() {
 * @returns {Function} benchmark function
 */
 function createBenchmark( len ) {
-	var count = new Int32Array( 1 );
-	var sum = new Float64Array( 1 );
+	var out;
 	var x = filledarrayBy( len, 'float64', rand );
+	out = new Float64Array( 2 );
 	return benchmark;
 
 	/**
@@ -81,13 +80,13 @@ function createBenchmark( len ) {
 
 		b.tic();
 		for ( i = 0; i < b.iterations; i++ ) {
-			dnannsumors( x.length, x, 1, 0, sum, 0, count, 0 );
-			if ( isnan( sum[ 0 ] ) ) {
+			dnannsumors( x.length, x, 1, 0, out, 1, 0 );
+			if ( isnan( out[ i%2 ] ) ) {
 				b.fail( 'should not return NaN' );
 			}
 		}
 		b.toc();
-		if ( isnan( sum[ 0 ] ) ) {
+		if ( isnan( out[ i%2 ] ) ) {
 			b.fail( 'should not return NaN' );
 		}
 		b.pass( 'benchmark finished' );

@@ -31,24 +31,22 @@ var addon = require( './../src/addon.node' );
 * @param {PositiveInteger} N - number of indexed elements
 * @param {Float64Array} x - input array
 * @param {integer} strideX - stride length for `x`
-* @param {Float64Array} sum - array containing a single element which is overwritten by the sum
-* @param {Int32Array} count - array containing a single element which is overwritten by the number of non-NaN elements
-* @returns {void}
+* @param {Float64Array} out - output array
+* @param {integer} strideOut - stride length for `out`
+* @returns {Float64Array} output array
 *
 * @example
 * var Float64Array = require( '@stdlib/array/float64' );
-* var Int32Array = require( '@stdlib/array/int32' );
 *
 * var x = new Float64Array( [ 1.0, -2.0, NaN, 2.0 ] );
-* var sum = new Float64Array( 1 );
-* var count = new Int32Array( 1 );
+* var out = new Float64Array( 2 );
 *
-* dnannsumors( x.length, x, 1, sum, count );
-* // sum => <Float64Array>[ 1.0 ]
-* // count => <Int32Array>[ 3 ]
+* var v = dnannsumors( x.length, x, 1, out, 1 );
+* // returns <Float64Array>[ 1.0, 3 ]
 */
-function dnannsumors( N, x, strideX, sum, count ) {
-	addon( N, x, strideX, sum, count );
+function dnannsumors( N, x, strideX, out, strideOut ) {
+	addon( N, x, strideX, out, strideOut );
+	return out;
 }
 
 

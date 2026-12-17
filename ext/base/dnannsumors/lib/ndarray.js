@@ -32,46 +32,44 @@ var isnan = require( '@stdlib/math/base/assert/is-nan' );
 * @param {Float64Array} x - input array
 * @param {integer} strideX - stride length for `x`
 * @param {NonNegativeInteger} offsetX - starting index for `x`
-* @param {Float64Array} sum - array containing an element which is overwritten by the sum
-* @param {NonNegativeInteger} offsetSum - index of the element in `sum`
-* @param {Int32Array} count - array containing an element which is overwritten by the number of non-NaN elements
-* @param {NonNegativeInteger} offsetCount - index of the element in `count`
-* @returns {void}
+* @param {Float64Array} out - output array
+* @param {integer} strideOut - stride length for `out`
+* @param {NonNegativeInteger} offsetOut - starting index for `out`
+* @returns {Float64Array} output array
 *
 * @example
 * var Float64Array = require( '@stdlib/array/float64' );
-* var Int32Array = require( '@stdlib/array/int32' );
 *
 * var x = new Float64Array( [ 2.0, 1.0, 2.0, -2.0, -2.0, 2.0, 3.0, 4.0, NaN, NaN ] );
-* var sum = new Float64Array( 1 );
-* var count = new Int32Array( 1 );
+* var out = new Float64Array( 2 );
 *
-* dnannsumors( 5, x, 2, 1, sum, 0, count, 0 );
-* // sum => <Float64Array>[ 5.0 ]
-* // count => <Int32Array>[ 4 ]
+* var v = dnannsumors( 5, x, 2, 1, out, 1, 0 );
+* // returns <Float64Array>[ 5.0, 4 ]
 */
-function dnannsumors( N, x, strideX, offsetX, sum, offsetSum, count, offsetCount ) { // eslint-disable-line max-len
+function dnannsumors( N, x, strideX, offsetX, out, strideOut, offsetOut ) {
+	var sum;
 	var ix;
-	var s;
+	var io;
 	var n;
 	var v;
 	var i;
 
+	io = offsetOut;
 	if ( N <= 0 ) {
-		sum[ offsetSum ] = 0.0;
-		count[ offsetCount ] = 0;
-		return;
+		out[ io ] = 0.0;
+		out[ io+strideOut ] = 0;
+		return out;
 	}
 	ix = offsetX;
 	if ( strideX === 0 ) {
 		if ( isnan( x[ ix ] ) ) {
-			sum[ offsetSum ] = 0.0;
-			count[ offsetCount ] = 0;
-			return;
+			out[ io ] = 0.0;
+			out[ io+strideOut ] = 0;
+			return out;
 		}
-		sum[ offsetSum ] = x[ ix ] * N;
-		count[ offsetCount ] = N;
-		return;
+		out[ io ] = x[ ix ] * N;
+		out[ io+strideOut ] = N;
+		return out;
 	}
 	// Find the first non-NaN element...
 	for ( i = 0; i < N; i++ ) {
@@ -82,23 +80,24 @@ function dnannsumors( N, x, strideX, offsetX, sum, offsetSum, count, offsetCount
 		ix += strideX;
 	}
 	if ( i === N ) {
-		sum[ offsetSum ] = 0.0;
-		count[ offsetCount ] = 0;
-		return;
+		out[ io ] = 0.0;
+		out[ io+strideOut ] = 0;
+		return out;
 	}
 	n = 1;
-	s = v;
+	sum = v;
 	ix += strideX;
 	i += 1;
 	for ( ; i < N; i++ ) {
 		if ( isnan( x[ ix ] ) === false ) {
-			s += x[ ix ];
+			sum += x[ ix ];
 			n += 1;
 		}
 		ix += strideX;
 	}
-	sum[ offsetSum ] = s;
-	count[ offsetCount ] = n;
+	out[ io ] = sum;
+	out[ io+strideOut ] = n;
+	return out;
 }
 
 
