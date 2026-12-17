@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`0b741d8`](https://github.com/stdlib-js/stdlib/commit/0b741d812450602994826cd364126fee30a513bc) - add `blas/ext/base/ndarray/sdsapxsumpw` [(#17203)](https://github.com/stdlib-js/stdlib/pull/17203)
 -   [`98bcba8`](https://github.com/stdlib-js/stdlib/commit/98bcba89f65fe5554c53a29be5c095bc13ac0201) - add `blas/ext/base/ndarray/gapxsumors` [(#17123)](https://github.com/stdlib-js/stdlib/pull/17123)
 -   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460)
 -   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459)
@@ -1166,6 +1167,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`0b741d8`](https://github.com/stdlib-js/stdlib/commit/0b741d812450602994826cd364126fee30a513bc) - **feat:** add `blas/ext/base/ndarray/sdsapxsumpw` [(#17203)](https://github.com/stdlib-js/stdlib/pull/17203) _(by Atharva Patange, Athan Reines)_
 -   [`98bcba8`](https://github.com/stdlib-js/stdlib/commit/98bcba89f65fe5554c53a29be5c095bc13ac0201) - **feat:** add `blas/ext/base/ndarray/gapxsumors` [(#17123)](https://github.com/stdlib-js/stdlib/pull/17123) _(by Atharva Patange)_
 -   [`d81ab38`](https://github.com/stdlib-js/stdlib/commit/d81ab3857c77db64ec3dc2f8fd0cea43f933fc97) - **refactor:** update `blas/base/drotg` to use separate in/out arrays [(#16954)](https://github.com/stdlib-js/stdlib/pull/16954) _(by Ujjwal Verma)_
 -   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c) - **refactor:** update `blas/ext/base/dnannsumors` to use separate output arrays [(#17481)](https://github.com/stdlib-js/stdlib/pull/17481) _(by Ujjwal Verma)_
