@@ -935,6 +935,14 @@
 
 ### BREAKING CHANGES
 
+-   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays instead of a single array for storing both the sum and count. This change stems from a desire to unify the API design for strided functions returning multiple scalars values, some of which may require different precision (e.g., returning a count).
+
+-   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
+
 -   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb): use separate output arrays
 
     -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
@@ -1153,6 +1161,8 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c) - **refactor:** update `blas/ext/base/dnannsumors` to use separate output arrays [(#17481)](https://github.com/stdlib-js/stdlib/pull/17481) _(by Ujjwal Verma)_
+-   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c) - **refactor:** update `blas/ext/base/gnannsumpw` to use separate output arrays [(#17477)](https://github.com/stdlib-js/stdlib/pull/17477) _(by Ujjwal Verma)_
 -   [`7fc9d0e`](https://github.com/stdlib-js/stdlib/commit/7fc9d0e8a12e8daf38bd70f92dcfac3795436213) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr2` [(#17595)](https://github.com/stdlib-js/stdlib/pull/17595) _(by Atishay Jain)_
 -   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - **feat:** add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460) _(by Atharva Patange)_
 -   [`4242001`](https://github.com/stdlib-js/stdlib/commit/4242001a02ef0b0c2a34ab618a65490c3b4efddd) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr` [(#17566)](https://github.com/stdlib-js/stdlib/pull/17566) _(by Atishay Jain)_
