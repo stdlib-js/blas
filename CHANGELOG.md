@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-16)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
@@ -1152,6 +1152,9 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`9f28e84`](https://github.com/stdlib-js/stdlib/commit/9f28e840cbe5e3b6799303cf908c7e6befe4ffcf) - **docs:** update example [(#17589)](https://github.com/stdlib-js/stdlib/pull/17589) _(by stdlib-bot)_
+-   [`6c54f97`](https://github.com/stdlib-js/stdlib/commit/6c54f97da5104cb880e019abe5f273835fc7295f) - **docs:** update example [(#17590)](https://github.com/stdlib-js/stdlib/pull/17590) _(by stdlib-bot)_
+-   [`07b7cc2`](https://github.com/stdlib-js/stdlib/commit/07b7cc244ad9cdd6a66cacb3e703ebc67db07824) - **docs:** update examples [(#17591)](https://github.com/stdlib-js/stdlib/pull/17591) _(by stdlib-bot)_
 -   [`d7816ed`](https://github.com/stdlib-js/stdlib/commit/d7816ed8160b13dd41a33a6005d91777d47fc500) - **docs:** fix parameter name and punctuation [(#17438)](https://github.com/stdlib-js/stdlib/pull/17438) _(by Philipp Burckhardt)_
 -   [`ef4c6f5`](https://github.com/stdlib-js/stdlib/commit/ef4c6f53dba764a46be2bc58fd3cdd6a098c4cee) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strsv` [(#17486)](https://github.com/stdlib-js/stdlib/pull/17486) _(by Atishay Jain)_
 -   [`ee0e27a`](https://github.com/stdlib-js/stdlib/commit/ee0e27ad9c5317e9128a041016d93b04ff91b0fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrsv` [(#17482)](https://github.com/stdlib-js/stdlib/pull/17482) _(by Atishay Jain)_
