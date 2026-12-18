@@ -1,0 +1,127 @@
+
+{{alias}}( N, x, strideX, sum, count )
+    Computes the sum of double-precision floating-point strided array elements,
+    ignoring `NaN` values and using ordinary recursive summation.
+
+    The `N` and stride parameters determine which elements are accessed at
+    runtime.
+
+    Indexing is relative to the first index. To introduce an offset, use a typed
+    array view.
+
+    If `N <= 0`, the function sets the sum to `0.0` and the number of non-NaN
+    elements to `0`.
+
+    Parameters
+    ----------
+    N: integer
+        Number of indexed elements.
+
+    x: Float64Array
+        Input array.
+
+    strideX: integer
+        Stride length for `x`.
+
+    sum: Float64Array
+        Array containing a single element which is overwritten by the sum.
+
+    count: Int32Array
+        Array containing a single element which is overwritten by the number of
+        non-NaN elements.
+
+    Examples
+    --------
+    // Standard Usage:
+    > var x = new {{alias:@stdlib/array/float64}}( [ 1.0, -2.0, NaN, 2.0 ] );
+    > var sum = new {{alias:@stdlib/array/float64}}( 1 );
+    > var count = new {{alias:@stdlib/array/int32}}( 1 );
+    > {{alias}}( x.length, x, 1, sum, count );
+    > sum
+    <Float64Array>[ 1.0 ]
+    > count
+    <Int32Array>[ 3 ]
+
+    // Using `N` and stride parameters:
+    > x = new {{alias:@stdlib/array/float64}}( [ -2.0, 1.0, 1.0, -5.0, 2.0, -1.0, NaN, NaN ] );
+    > sum = new {{alias:@stdlib/array/float64}}( 1 );
+    > count = new {{alias:@stdlib/array/int32}}( 1 );
+    > {{alias}}( 4, x, 2, sum, count );
+    > sum
+    <Float64Array>[ 1.0 ]
+    > count
+    <Int32Array>[ 3 ]
+
+    // Using view offsets:
+    > var x0 = new {{alias:@stdlib/array/float64}}( [ 1.0, -2.0, 3.0, 2.0, 5.0, 1.0, NaN, NaN ] );
+    > var x1 = new {{alias:@stdlib/array/float64}}( x0.buffer, x0.BYTES_PER_ELEMENT*1 );
+    > sum = new {{alias:@stdlib/array/float64}}( 1 );
+    > count = new {{alias:@stdlib/array/int32}}( 1 );
+    > {{alias}}( 4, x1, 2, sum, count );
+    > sum
+    <Float64Array>[ 1.0 ]
+    > count
+    <Int32Array>[ 3 ]
+
+
+{{alias}}.ndarray( N, x, strideX, offsetX, sum, offsetSum, count, offsetCount )
+    Computes the sum of double-precision floating-point strided array elements,
+    ignoring `NaN` values and using ordinary recursive summation and alternative
+    indexing semantics.
+
+    While typed array views mandate a view offset based on the underlying
+    buffer, the offset parameters support indexing semantics based on starting
+    indices.
+
+    Parameters
+    ----------
+    N: integer
+        Number of indexed elements.
+
+    x: Float64Array
+        Input array.
+
+    strideX: integer
+        Stride length for `x`.
+
+    offsetX: integer
+        Starting index for `x`.
+
+    sum: Float64Array
+        Array containing an element which is overwritten by the sum.
+
+    offsetSum: integer
+        Index of the element in `sum`.
+
+    count: Int32Array
+        Array containing an element which is overwritten by the number of
+        non-NaN elements.
+
+    offsetCount: integer
+        Index of the element in `count`.
+
+    Examples
+    --------
+    // Standard Usage:
+    > var x = new {{alias:@stdlib/array/float64}}( [ 1.0, -2.0, NaN, 2.0 ] );
+    > var sum = new {{alias:@stdlib/array/float64}}( 1 );
+    > var count = new {{alias:@stdlib/array/int32}}( 1 );
+    > {{alias}}.ndarray( x.length, x, 1, 0, sum, 0, count, 0 );
+    > sum
+    <Float64Array>[ 1.0 ]
+    > count
+    <Int32Array>[ 3 ]
+
+    // Using offset parameters:
+    > x = new {{alias:@stdlib/array/float64}}( [ 1.0, -2.0, 3.0, 2.0, 5.0, 1.0, NaN, NaN ] );
+    > sum = new {{alias:@stdlib/array/float64}}( 2 );
+    > count = new {{alias:@stdlib/array/int32}}( 3 );
+    > {{alias}}.ndarray( 4, x, 2, 1, sum, 1, count, 2 );
+    > sum
+    <Float64Array>[ 0.0, 1.0 ]
+    > count
+    <Int32Array>[ 0, 0, 3 ]
+
+    See Also
+    --------
+
