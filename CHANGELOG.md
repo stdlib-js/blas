@@ -1172,8 +1172,6 @@ A total of 7 issues were closed in this release:
 
 <details>
 
--   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
--   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`09db770`](https://github.com/stdlib-js/stdlib/commit/09db7705c93d55d715eb4b06c7bdb3410f6591fc) - **docs:** update examples [(#17623)](https://github.com/stdlib-js/stdlib/pull/17623) _(by stdlib-bot)_
 -   [`3d78524`](https://github.com/stdlib-js/stdlib/commit/3d785249e30d294e1423f71169ca4077056f349a) - **docs:** update example [(#17624)](https://github.com/stdlib-js/stdlib/pull/17624) _(by stdlib-bot)_
 -   [`5ae738c`](https://github.com/stdlib-js/stdlib/commit/5ae738cacb60fc0d745d9b7a152cf368fda98172) - **docs:** update namespace table of contents [(#17628)](https://github.com/stdlib-js/stdlib/pull/17628) _(by stdlib-bot)_
