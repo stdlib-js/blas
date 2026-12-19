@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
 ### Features
 
+-   [`736921f`](https://github.com/stdlib-js/stdlib/commit/736921f5bc27ece4b38ce82f88094f526e944c2e) - add `blas/ext/base/sindex-of-less-than-sorted` [(#16014)](https://github.com/stdlib-js/stdlib/pull/16014)
 -   [`66eb623`](https://github.com/stdlib-js/stdlib/commit/66eb623470b1bbeff0b67de64ac16142ca823e40) - add `blas/ext/base/ndarray/sindex-of-less-than` [(#15885)](https://github.com/stdlib-js/stdlib/pull/15885)
 -   [`fdafaf7`](https://github.com/stdlib-js/stdlib/commit/fdafaf7db9eab4a04a8585b5537f60f04f79f4e9) - add `blas/ext/base/sindex-of-less-than` [(#14968)](https://github.com/stdlib-js/stdlib/pull/14968)
 -   [`8c61333`](https://github.com/stdlib-js/stdlib/commit/8c613331f3c68c81408a574dbb609a4e384ed568) - add `blas/ext/base/sindex-of-less-than-equal-sorted` [(#16280)](https://github.com/stdlib-js/stdlib/pull/16280)
@@ -1175,6 +1176,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`736921f`](https://github.com/stdlib-js/stdlib/commit/736921f5bc27ece4b38ce82f88094f526e944c2e) - **feat:** add `blas/ext/base/sindex-of-less-than-sorted` [(#16014)](https://github.com/stdlib-js/stdlib/pull/16014) _(by Sachin Pangal)_
 -   [`66eb623`](https://github.com/stdlib-js/stdlib/commit/66eb623470b1bbeff0b67de64ac16142ca823e40) - **feat:** add `blas/ext/base/ndarray/sindex-of-less-than` [(#15885)](https://github.com/stdlib-js/stdlib/pull/15885) _(by Muhammad Haris)_
 -   [`fdafaf7`](https://github.com/stdlib-js/stdlib/commit/fdafaf7db9eab4a04a8585b5537f60f04f79f4e9) - **feat:** add `blas/ext/base/sindex-of-less-than` [(#14968)](https://github.com/stdlib-js/stdlib/pull/14968) _(by Muhammad Haris, Athan Reines)_
 -   [`8c61333`](https://github.com/stdlib-js/stdlib/commit/8c613331f3c68c81408a574dbb609a4e384ed568) - **feat:** add `blas/ext/base/sindex-of-less-than-equal-sorted` [(#16280)](https://github.com/stdlib-js/stdlib/pull/16280) _(by Sachin Pangal)_
