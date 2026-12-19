@@ -1179,6 +1179,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`0c41b9e`](https://github.com/stdlib-js/stdlib/commit/0c41b9ec50faaec3188762b8cbed9f09eb372285) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/sgemm` [(#17681)](https://github.com/stdlib-js/stdlib/pull/17681) _(by Atishay Jain)_
 -   [`f9be1a7`](https://github.com/stdlib-js/stdlib/commit/f9be1a7bc4a115602e425dd7c79922bcdb5a902d) - **docs:** update Markdown equation elements [(#17653)](https://github.com/stdlib-js/stdlib/pull/17653) _(by stdlib-bot)_
 -   [`22000b8`](https://github.com/stdlib-js/stdlib/commit/22000b8c7f58cfb9fb317d883a4ea9e09b2008db) - **chore:** fix JavaScript lint errors [(#16932)](https://github.com/stdlib-js/stdlib/pull/16932) _(by Sijan Bhandari)_
 -   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - **feat:** add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884) _(by Muhammad Haris)_
