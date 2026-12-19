@@ -1165,9 +1165,9 @@
 
 ### Closed Issues
 
-A total of 7 issues were closed in this release:
+A total of 8 issues were closed in this release:
 
-[#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13550](https://github.com/stdlib-js/stdlib/issues/13550), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823), [#16737](https://github.com/stdlib-js/stdlib/issues/16737)
+[#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13550](https://github.com/stdlib-js/stdlib/issues/13550), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823), [#16737](https://github.com/stdlib-js/stdlib/issues/16737), [#16911](https://github.com/stdlib-js/stdlib/issues/16911)
 
 </section>
 
@@ -1179,6 +1179,7 @@ A total of 7 issues were closed in this release:
 
 <details>
 
+-   [`22000b8`](https://github.com/stdlib-js/stdlib/commit/22000b8c7f58cfb9fb317d883a4ea9e09b2008db) - **chore:** fix JavaScript lint errors [(#16932)](https://github.com/stdlib-js/stdlib/pull/16932) _(by Sijan Bhandari)_
 -   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - **feat:** add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884) _(by Muhammad Haris)_
 -   [`0fa226b`](https://github.com/stdlib-js/stdlib/commit/0fa226b6337aba2bcd069eb4cb97a9b0aaada4d4) - **feat:** add `blas/ext/base/dindex-of-less-than-sorted` [(#15985)](https://github.com/stdlib-js/stdlib/pull/15985) _(by Sachin Pangal)_
 -   [`1fe4d5f`](https://github.com/stdlib-js/stdlib/commit/1fe4d5f9a06cc731b177d28033f8aa48e8f801b6) - **feat:** add `blas/ext/base/dindex-of-less-than` [(#14971)](https://github.com/stdlib-js/stdlib/pull/14971) _(by Muhammad Haris, Athan Reines)_
@@ -2567,7 +2568,7 @@ A total of 7 issues were closed in this release:
 
 ### Contributors
 
-A total of 47 people contributed to this release. Thank you to the following contributors:
+A total of 48 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -2607,6 +2608,7 @@ A total of 47 people contributed to this release. Thank you to the following con
 -   Samarth Kolarkar
 -   Shabareesh Shetty
 -   Shresth Singh
+-   Sijan Bhandari
 -   Sutar Siddhram Kashinath
 -   Suyog
 -   UJJWAL RAJ
