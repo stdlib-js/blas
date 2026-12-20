@@ -949,6 +949,10 @@
 
 ### BREAKING CHANGES
 
+-   [`1a84a61`](https://github.com/stdlib-js/stdlib/commit/1a84a614cf49836038be2fc631de54389437f384): rename `assign` method to `ndarray`
+
+    -   This change was made in order to align `drotg` with other packages in this namespace supporting single-element output arrays with a single offset parameter. The offset parameter is intended to support generalized ndarray usage, so aligning the method name makes sense and is consistent with elsewhere. To migrate, users should simply update their usage of `assign` to `ndarray`.
+
 -   [`d81ab38`](https://github.com/stdlib-js/stdlib/commit/d81ab3857c77db64ec3dc2f8fd0cea43f933fc97): use separate output arrays
 
     -   This commit replaces a single output array with two separate output array arguments, thus more closely mirroring the underlying BLAS API. This further allows for eventually providing separate ndarray arguments for the respective quantities, which is a general pattern we are working toward.
@@ -1179,6 +1183,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`1a84a61`](https://github.com/stdlib-js/stdlib/commit/1a84a614cf49836038be2fc631de54389437f384) - **refactor:** rename `assign` method to `ndarray` in `blas/base/drotg` [(#17609)](https://github.com/stdlib-js/stdlib/pull/17609) _(by Ujjwal Verma)_
 -   [`0561c77`](https://github.com/stdlib-js/stdlib/commit/0561c771317344488271a4c202d1ba9029c4ea59) - **chore:** update package meta data [(#17706)](https://github.com/stdlib-js/stdlib/pull/17706) _(by stdlib-bot)_
 -   [`af6692e`](https://github.com/stdlib-js/stdlib/commit/af6692e72bcde5a1dc50dd3f04d54710da0db9c5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcopy-within` [(#17638)](https://github.com/stdlib-js/stdlib/pull/17638) _(by Gopal Raj Lohiya)_
 -   [`0929f1b`](https://github.com/stdlib-js/stdlib/commit/0929f1bac5dbd7f5b88b9102f6c4c8bec9030dd8) - **docs:** clean-up [(#17669)](https://github.com/stdlib-js/stdlib/pull/17669) _(by Philipp Burckhardt)_
