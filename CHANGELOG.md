@@ -1179,6 +1179,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`af6692e`](https://github.com/stdlib-js/stdlib/commit/af6692e72bcde5a1dc50dd3f04d54710da0db9c5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcopy-within` [(#17638)](https://github.com/stdlib-js/stdlib/pull/17638) _(by Gopal Raj Lohiya)_
 -   [`0929f1b`](https://github.com/stdlib-js/stdlib/commit/0929f1bac5dbd7f5b88b9102f6c4c8bec9030dd8) - **docs:** clean-up [(#17669)](https://github.com/stdlib-js/stdlib/pull/17669) _(by Philipp Burckhardt)_
 -   [`3bf2bd7`](https://github.com/stdlib-js/stdlib/commit/3bf2bd72cadf8b4bfd7827383bdcf5e9a69f5b83) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/first-index-less-than` [(#17606)](https://github.com/stdlib-js/stdlib/pull/17606) _(by Sharman1661)_
 -   [`0c41b9e`](https://github.com/stdlib-js/stdlib/commit/0c41b9ec50faaec3188762b8cbed9f09eb372285) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/sgemm` [(#17681)](https://github.com/stdlib-js/stdlib/pull/17681) _(by Atishay Jain)_
