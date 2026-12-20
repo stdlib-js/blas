@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`99b9da9`](https://github.com/stdlib-js/stdlib/commit/99b9da9615bad90f6864bcf2c1e261af8ff99304) - add Highway SIMD support to `blas/ext/base/dsumpw` [(#15106)](https://github.com/stdlib-js/stdlib/pull/15106)
 -   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884)
 -   [`0fa226b`](https://github.com/stdlib-js/stdlib/commit/0fa226b6337aba2bcd069eb4cb97a9b0aaada4d4) - add `blas/ext/base/dindex-of-less-than-sorted` [(#15985)](https://github.com/stdlib-js/stdlib/pull/15985)
 -   [`1fe4d5f`](https://github.com/stdlib-js/stdlib/commit/1fe4d5f9a06cc731b177d28033f8aa48e8f801b6) - add `blas/ext/base/dindex-of-less-than` [(#14971)](https://github.com/stdlib-js/stdlib/pull/14971)
@@ -1183,6 +1184,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`99b9da9`](https://github.com/stdlib-js/stdlib/commit/99b9da9615bad90f6864bcf2c1e261af8ff99304) - **feat:** add Highway SIMD support to `blas/ext/base/dsumpw` [(#15106)](https://github.com/stdlib-js/stdlib/pull/15106) _(by Chanho Lee, Athan Reines)_
 -   [`e898097`](https://github.com/stdlib-js/stdlib/commit/e8980974b84c51bfc099a438a547f668b3c175c6) - **docs:** update example [(#17709)](https://github.com/stdlib-js/stdlib/pull/17709) _(by stdlib-bot)_
 -   [`abded32`](https://github.com/stdlib-js/stdlib/commit/abded32efa270eec1104b4a453dc809c9cb55b8c) - **docs:** update example [(#17708)](https://github.com/stdlib-js/stdlib/pull/17708) _(by stdlib-bot)_
 -   [`1a84a61`](https://github.com/stdlib-js/stdlib/commit/1a84a614cf49836038be2fc631de54389437f384) - **refactor:** rename `assign` method to `ndarray` in `blas/base/drotg` [(#17609)](https://github.com/stdlib-js/stdlib/pull/17609) _(by Ujjwal Verma)_
@@ -2581,7 +2583,7 @@ A total of 8 issues were closed in this release:
 
 ### Contributors
 
-A total of 49 people contributed to this release. Thank you to the following contributors:
+A total of 50 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -2595,6 +2597,7 @@ A total of 49 people contributed to this release. Thank you to the following con
 -   Athan Reines
 -   Atharva Patange
 -   Atishay Jain
+-   Chanho Lee
 -   Chirag Anand
 -   Debojit Dey
 -   Deepak Meena
