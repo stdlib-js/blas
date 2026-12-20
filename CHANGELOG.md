@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-19)
+## Unreleased (2026-12-20)
 
 <section class="features">
 
@@ -1179,6 +1179,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`0929f1b`](https://github.com/stdlib-js/stdlib/commit/0929f1bac5dbd7f5b88b9102f6c4c8bec9030dd8) - **docs:** clean-up [(#17669)](https://github.com/stdlib-js/stdlib/pull/17669) _(by Philipp Burckhardt)_
 -   [`3bf2bd7`](https://github.com/stdlib-js/stdlib/commit/3bf2bd72cadf8b4bfd7827383bdcf5e9a69f5b83) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/first-index-less-than` [(#17606)](https://github.com/stdlib-js/stdlib/pull/17606) _(by Sharman1661)_
 -   [`0c41b9e`](https://github.com/stdlib-js/stdlib/commit/0c41b9ec50faaec3188762b8cbed9f09eb372285) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/sgemm` [(#17681)](https://github.com/stdlib-js/stdlib/pull/17681) _(by Atishay Jain)_
 -   [`f9be1a7`](https://github.com/stdlib-js/stdlib/commit/f9be1a7bc4a115602e425dd7c79922bcdb5a902d) - **docs:** update Markdown equation elements [(#17653)](https://github.com/stdlib-js/stdlib/pull/17653) _(by stdlib-bot)_
