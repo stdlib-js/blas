@@ -1183,6 +1183,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`abded32`](https://github.com/stdlib-js/stdlib/commit/abded32efa270eec1104b4a453dc809c9cb55b8c) - **docs:** update example [(#17708)](https://github.com/stdlib-js/stdlib/pull/17708) _(by stdlib-bot)_
 -   [`1a84a61`](https://github.com/stdlib-js/stdlib/commit/1a84a614cf49836038be2fc631de54389437f384) - **refactor:** rename `assign` method to `ndarray` in `blas/base/drotg` [(#17609)](https://github.com/stdlib-js/stdlib/pull/17609) _(by Ujjwal Verma)_
 -   [`0561c77`](https://github.com/stdlib-js/stdlib/commit/0561c771317344488271a4c202d1ba9029c4ea59) - **chore:** update package meta data [(#17706)](https://github.com/stdlib-js/stdlib/pull/17706) _(by stdlib-bot)_
 -   [`af6692e`](https://github.com/stdlib-js/stdlib/commit/af6692e72bcde5a1dc50dd3f04d54710da0db9c5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcopy-within` [(#17638)](https://github.com/stdlib-js/stdlib/pull/17638) _(by Gopal Raj Lohiya)_
