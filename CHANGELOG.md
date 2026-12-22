@@ -1185,6 +1185,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`44ad534`](https://github.com/stdlib-js/stdlib/commit/44ad534613425f17ba83a1a18dc7f33570d9fc71) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/sdsdot` [(#17753)](https://github.com/stdlib-js/stdlib/pull/17753) _(by Shivam Kumar)_
 -   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - **fix:** ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788) _(by Abhay Siri A M)_
 -   [`373956c`](https://github.com/stdlib-js/stdlib/commit/373956c2c99cd05c5c413fbe889107af1f47ce5f) - **test:** fix filenames [(#17766)](https://github.com/stdlib-js/stdlib/pull/17766) _(by Philipp Burckhardt)_
 -   [`f1efec6`](https://github.com/stdlib-js/stdlib/commit/f1efec6f421d9d6ec1a5f159f1f3b68c5e15213e) - **docs:** fix out-of-bounds array accesses in C examples [(#17789)](https://github.com/stdlib-js/stdlib/pull/17789) _(by anee3)_
@@ -2587,7 +2588,7 @@ A total of 9 issues were closed in this release:
 
 ### Contributors
 
-A total of 51 people contributed to this release. Thank you to the following contributors:
+A total of 52 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Abhay Siri A M
@@ -2629,6 +2630,7 @@ A total of 51 people contributed to this release. Thank you to the following con
 -   Samarth Kolarkar
 -   Shabareesh Shetty
 -   Sharman1661
+-   Shivam Kumar
 -   Shresth Singh
 -   Sijan Bhandari
 -   Sutar Siddhram Kashinath
