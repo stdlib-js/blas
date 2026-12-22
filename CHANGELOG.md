@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-20)
+## Unreleased (2026-12-22)
 
 <section class="features">
 
@@ -1184,6 +1184,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`f1efec6`](https://github.com/stdlib-js/stdlib/commit/f1efec6f421d9d6ec1a5f159f1f3b68c5e15213e) - **docs:** fix out-of-bounds array accesses in C examples [(#17789)](https://github.com/stdlib-js/stdlib/pull/17789) _(by anee3)_
 -   [`99b9da9`](https://github.com/stdlib-js/stdlib/commit/99b9da9615bad90f6864bcf2c1e261af8ff99304) - **feat:** add Highway SIMD support to `blas/ext/base/dsumpw` [(#15106)](https://github.com/stdlib-js/stdlib/pull/15106) _(by Chanho Lee, Athan Reines)_
 -   [`e898097`](https://github.com/stdlib-js/stdlib/commit/e8980974b84c51bfc099a438a547f668b3c175c6) - **docs:** update example [(#17709)](https://github.com/stdlib-js/stdlib/pull/17709) _(by stdlib-bot)_
 -   [`abded32`](https://github.com/stdlib-js/stdlib/commit/abded32efa270eec1104b4a453dc809c9cb55b8c) - **docs:** update example [(#17708)](https://github.com/stdlib-js/stdlib/pull/17708) _(by stdlib-bot)_
