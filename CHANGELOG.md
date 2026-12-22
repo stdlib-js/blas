@@ -917,6 +917,7 @@
 
 ### Bug Fixes
 
+-   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788)
 -   [`c545ca1`](https://github.com/stdlib-js/stdlib/commit/c545ca16b604f0084406c5fa6b9c598262c26a5a) - return `β*C` when `K` is zero [(#16477)](https://github.com/stdlib-js/stdlib/pull/16477)
 -   [`c73cd1e`](https://github.com/stdlib-js/stdlib/commit/c73cd1e7b32f9eb83be97050cdc0b5f605173539) - advance indices in unrolled loops of portable `dcopy` and `scopy` [(#16122)](https://github.com/stdlib-js/stdlib/pull/16122)
 -   [`e3f60dd`](https://github.com/stdlib-js/stdlib/commit/e3f60dd4c8366eb9c7f7d4885b1c3b391dacf1a8) - use resolved transpose operations when validating leading dimensions in `blas/base/*gemm` [(#16386)](https://github.com/stdlib-js/stdlib/pull/16386)
@@ -1170,9 +1171,9 @@
 
 ### Closed Issues
 
-A total of 8 issues were closed in this release:
+A total of 9 issues were closed in this release:
 
-[#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13550](https://github.com/stdlib-js/stdlib/issues/13550), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823), [#16737](https://github.com/stdlib-js/stdlib/issues/16737), [#16911](https://github.com/stdlib-js/stdlib/issues/16911)
+[#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13550](https://github.com/stdlib-js/stdlib/issues/13550), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823), [#16737](https://github.com/stdlib-js/stdlib/issues/16737), [#16911](https://github.com/stdlib-js/stdlib/issues/16911), [#17781](https://github.com/stdlib-js/stdlib/issues/17781)
 
 </section>
 
@@ -1184,6 +1185,7 @@ A total of 8 issues were closed in this release:
 
 <details>
 
+-   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - **fix:** ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788) _(by Abhay Siri A M)_
 -   [`373956c`](https://github.com/stdlib-js/stdlib/commit/373956c2c99cd05c5c413fbe889107af1f47ce5f) - **test:** fix filenames [(#17766)](https://github.com/stdlib-js/stdlib/pull/17766) _(by Philipp Burckhardt)_
 -   [`f1efec6`](https://github.com/stdlib-js/stdlib/commit/f1efec6f421d9d6ec1a5f159f1f3b68c5e15213e) - **docs:** fix out-of-bounds array accesses in C examples [(#17789)](https://github.com/stdlib-js/stdlib/pull/17789) _(by anee3)_
 -   [`99b9da9`](https://github.com/stdlib-js/stdlib/commit/99b9da9615bad90f6864bcf2c1e261af8ff99304) - **feat:** add Highway SIMD support to `blas/ext/base/dsumpw` [(#15106)](https://github.com/stdlib-js/stdlib/pull/15106) _(by Chanho Lee, Athan Reines)_
@@ -2585,9 +2587,10 @@ A total of 8 issues were closed in this release:
 
 ### Contributors
 
-A total of 50 people contributed to this release. Thank you to the following contributors:
+A total of 51 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
+-   Abhay Siri A M
 -   Aditya Kumar
 -   Aman Bhansali
 -   Aman Singh
