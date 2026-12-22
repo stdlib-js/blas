@@ -1185,6 +1185,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`3e67955`](https://github.com/stdlib-js/stdlib/commit/3e679555ff311bd3db33ef2be2c0ba240dc84e9c) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/gsyr` [(#17758)](https://github.com/stdlib-js/stdlib/pull/17758) _(by Shivam Kumar, Athan Reines)_
 -   [`094ec1f`](https://github.com/stdlib-js/stdlib/commit/094ec1ffa35c4e4e6c1325087680ded31f5bb7cc) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/sspr` [(#17757)](https://github.com/stdlib-js/stdlib/pull/17757) _(by Shivam Kumar, Athan Reines)_
 -   [`0ec84ea`](https://github.com/stdlib-js/stdlib/commit/0ec84ea45edf96f283181e6b7463efe035e1333c) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/gscal` [(#17756)](https://github.com/stdlib-js/stdlib/pull/17756) _(by Shivam Kumar)_
 -   [`626694e`](https://github.com/stdlib-js/stdlib/commit/626694e9512f3043aa532ddebc296618f9fa7576) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/zdscal` [(#17755)](https://github.com/stdlib-js/stdlib/pull/17755) _(by Shivam Kumar)_
