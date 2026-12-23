@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-22)
+## Unreleased (2026-12-23)
 
 <section class="features">
 
@@ -1185,6 +1185,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`3257d6e`](https://github.com/stdlib-js/stdlib/commit/3257d6e2ca57e9f9113c140aba9aabee56536367) - **build:** remove `-lhwy` from Wasm configuration in `blas/ext/base/dsumpw` [(#17840)](https://github.com/stdlib-js/stdlib/pull/17840) _(by Chanho Lee)_
 -   [`efb6770`](https://github.com/stdlib-js/stdlib/commit/efb6770ae3546f4ebd35700912a441766e2f056f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/ggemm` [(#17760)](https://github.com/stdlib-js/stdlib/pull/17760) _(by Shivam Kumar, Athan Reines)_
 -   [`3e23cbf`](https://github.com/stdlib-js/stdlib/commit/3e23cbf2bc763789fe5d071ef26e0c6909a1a7cb) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/ggemv` [(#17759)](https://github.com/stdlib-js/stdlib/pull/17759) _(by Shivam Kumar, Athan Reines)_
 -   [`3e67955`](https://github.com/stdlib-js/stdlib/commit/3e679555ff311bd3db33ef2be2c0ba240dc84e9c) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/gsyr` [(#17758)](https://github.com/stdlib-js/stdlib/pull/17758) _(by Shivam Kumar, Athan Reines)_
