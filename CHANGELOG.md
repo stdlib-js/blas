@@ -1185,6 +1185,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`74573e2`](https://github.com/stdlib-js/stdlib/commit/74573e2d89b62533d86cbab7cc1821ba3b13246b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`c61ac71`](https://github.com/stdlib-js/stdlib/commit/c61ac717523a0bb6657a56e49579c4dfaefc810f) - **docs:** update examples [(#17831)](https://github.com/stdlib-js/stdlib/pull/17831) _(by stdlib-bot)_
 -   [`3257d6e`](https://github.com/stdlib-js/stdlib/commit/3257d6e2ca57e9f9113c140aba9aabee56536367) - **build:** remove `-lhwy` from Wasm configuration in `blas/ext/base/dsumpw` [(#17840)](https://github.com/stdlib-js/stdlib/pull/17840) _(by Chanho Lee)_
 -   [`efb6770`](https://github.com/stdlib-js/stdlib/commit/efb6770ae3546f4ebd35700912a441766e2f056f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/ggemm` [(#17760)](https://github.com/stdlib-js/stdlib/pull/17760) _(by Shivam Kumar, Athan Reines)_
