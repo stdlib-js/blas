@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-23)
+## Unreleased (2026-12-27)
 
 <section class="features">
 
 ### Features
 
+-   [`c47ef6a`](https://github.com/stdlib-js/stdlib/commit/c47ef6ae3fb7a86792b7c1641153d917742b4317) - add SIMD support to `blas/base/daxpy` [(#13068)](https://github.com/stdlib-js/stdlib/pull/13068)
 -   [`99b9da9`](https://github.com/stdlib-js/stdlib/commit/99b9da9615bad90f6864bcf2c1e261af8ff99304) - add Highway SIMD support to `blas/ext/base/dsumpw` [(#15106)](https://github.com/stdlib-js/stdlib/pull/15106)
 -   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884)
 -   [`0fa226b`](https://github.com/stdlib-js/stdlib/commit/0fa226b6337aba2bcd069eb4cb97a9b0aaada4d4) - add `blas/ext/base/dindex-of-less-than-sorted` [(#15985)](https://github.com/stdlib-js/stdlib/pull/15985)
@@ -1185,6 +1186,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`c47ef6a`](https://github.com/stdlib-js/stdlib/commit/c47ef6ae3fb7a86792b7c1641153d917742b4317) - **feat:** add SIMD support to `blas/base/daxpy` [(#13068)](https://github.com/stdlib-js/stdlib/pull/13068) _(by Aayush Khanna, Athan Reines)_
 -   [`74573e2`](https://github.com/stdlib-js/stdlib/commit/74573e2d89b62533d86cbab7cc1821ba3b13246b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`c61ac71`](https://github.com/stdlib-js/stdlib/commit/c61ac717523a0bb6657a56e49579c4dfaefc810f) - **docs:** update examples [(#17831)](https://github.com/stdlib-js/stdlib/pull/17831) _(by stdlib-bot)_
 -   [`3257d6e`](https://github.com/stdlib-js/stdlib/commit/3257d6e2ca57e9f9113c140aba9aabee56536367) - **build:** remove `-lhwy` from Wasm configuration in `blas/ext/base/dsumpw` [(#17840)](https://github.com/stdlib-js/stdlib/pull/17840) _(by Chanho Lee)_
@@ -2597,9 +2599,10 @@ A total of 9 issues were closed in this release:
 
 ### Contributors
 
-A total of 52 people contributed to this release. Thank you to the following contributors:
+A total of 53 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
+-   Aayush Khanna
 -   Abhay Siri A M
 -   Aditya Kumar
 -   Aman Bhansali
