@@ -1187,6 +1187,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`e045901`](https://github.com/stdlib-js/stdlib/commit/e045901a465e721653aa27869189d1b5c52f1514) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnanasumors` [(#17936)](https://github.com/stdlib-js/stdlib/pull/17936) _(by Prakhar Singh, Ujjwal Verma)_
 -   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - **fix:** use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893) _(by Uday Gund)_
 -   [`c47ef6a`](https://github.com/stdlib-js/stdlib/commit/c47ef6ae3fb7a86792b7c1641153d917742b4317) - **feat:** add SIMD support to `blas/base/daxpy` [(#13068)](https://github.com/stdlib-js/stdlib/pull/13068) _(by Aayush Khanna, Athan Reines)_
 -   [`74573e2`](https://github.com/stdlib-js/stdlib/commit/74573e2d89b62533d86cbab7cc1821ba3b13246b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -2601,7 +2602,7 @@ A total of 9 issues were closed in this release:
 
 ### Contributors
 
-A total of 54 people contributed to this release. Thank you to the following contributors:
+A total of 55 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aayush Khanna
@@ -2637,6 +2638,7 @@ A total of 54 people contributed to this release. Thank you to the following con
 -   MJ
 -   Muhammad Haris
 -   Philipp Burckhardt
+-   Prakhar Singh
 -   Prashant Kumar Yadav
 -   Rayan Salhab
 -   SARTHAK
