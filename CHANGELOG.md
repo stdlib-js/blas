@@ -1187,6 +1187,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`ddef9f0`](https://github.com/stdlib-js/stdlib/commit/ddef9f081460456acef86d2dc05ca337477eb3b0) - **docs:** fix comment typo [(#17962)](https://github.com/stdlib-js/stdlib/pull/17962) _(by Philipp Burckhardt)_
 -   [`b671b45`](https://github.com/stdlib-js/stdlib/commit/b671b4513e5a9dd63ce894afa66f7c975b800867) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dfill-nan` [(#17847)](https://github.com/stdlib-js/stdlib/pull/17847) _(by Prakhar Singh, Muhammad Haris)_
 -   [`46fdb7d`](https://github.com/stdlib-js/stdlib/commit/46fdb7d9ad67746cc5d5d4b8aee635b0945cfc90) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnannsum` [(#17963)](https://github.com/stdlib-js/stdlib/pull/17963) _(by Prakhar Singh)_
 -   [`e045901`](https://github.com/stdlib-js/stdlib/commit/e045901a465e721653aa27869189d1b5c52f1514) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnanasumors` [(#17936)](https://github.com/stdlib-js/stdlib/pull/17936) _(by Prakhar Singh, Ujjwal Verma)_
