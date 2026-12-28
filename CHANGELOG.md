@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-27)
+## Unreleased (2026-12-28)
 
 <section class="features">
 
@@ -918,6 +918,7 @@
 
 ### Bug Fixes
 
+-   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893)
 -   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788)
 -   [`c545ca1`](https://github.com/stdlib-js/stdlib/commit/c545ca16b604f0084406c5fa6b9c598262c26a5a) - return `β*C` when `K` is zero [(#16477)](https://github.com/stdlib-js/stdlib/pull/16477)
 -   [`c73cd1e`](https://github.com/stdlib-js/stdlib/commit/c73cd1e7b32f9eb83be97050cdc0b5f605173539) - advance indices in unrolled loops of portable `dcopy` and `scopy` [(#16122)](https://github.com/stdlib-js/stdlib/pull/16122)
@@ -1186,6 +1187,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - **fix:** use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893) _(by Uday Gund)_
 -   [`c47ef6a`](https://github.com/stdlib-js/stdlib/commit/c47ef6ae3fb7a86792b7c1641153d917742b4317) - **feat:** add SIMD support to `blas/base/daxpy` [(#13068)](https://github.com/stdlib-js/stdlib/pull/13068) _(by Aayush Khanna, Athan Reines)_
 -   [`74573e2`](https://github.com/stdlib-js/stdlib/commit/74573e2d89b62533d86cbab7cc1821ba3b13246b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`c61ac71`](https://github.com/stdlib-js/stdlib/commit/c61ac717523a0bb6657a56e49579c4dfaefc810f) - **docs:** update examples [(#17831)](https://github.com/stdlib-js/stdlib/pull/17831) _(by stdlib-bot)_
@@ -2599,7 +2601,7 @@ A total of 9 issues were closed in this release:
 
 ### Contributors
 
-A total of 53 people contributed to this release. Thank you to the following contributors:
+A total of 54 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aayush Khanna
@@ -2648,6 +2650,7 @@ A total of 53 people contributed to this release. Thank you to the following con
 -   Sutar Siddhram Kashinath
 -   Suyog
 -   UJJWAL RAJ
+-   Uday Gund
 -   Ujjwal Verma
 -   anee3
 -   mantrapatel05
