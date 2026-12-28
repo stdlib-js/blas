@@ -1187,6 +1187,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`46fdb7d`](https://github.com/stdlib-js/stdlib/commit/46fdb7d9ad67746cc5d5d4b8aee635b0945cfc90) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnannsum` [(#17963)](https://github.com/stdlib-js/stdlib/pull/17963) _(by Prakhar Singh)_
 -   [`e045901`](https://github.com/stdlib-js/stdlib/commit/e045901a465e721653aa27869189d1b5c52f1514) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnanasumors` [(#17936)](https://github.com/stdlib-js/stdlib/pull/17936) _(by Prakhar Singh, Ujjwal Verma)_
 -   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - **fix:** use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893) _(by Uday Gund)_
 -   [`c47ef6a`](https://github.com/stdlib-js/stdlib/commit/c47ef6ae3fb7a86792b7c1641153d917742b4317) - **feat:** add SIMD support to `blas/base/daxpy` [(#13068)](https://github.com/stdlib-js/stdlib/pull/13068) _(by Aayush Khanna, Athan Reines)_
