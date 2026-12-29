@@ -918,6 +918,7 @@
 
 ### Bug Fixes
 
+-   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003)
 -   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983)
 -   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893)
 -   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788)
@@ -1174,9 +1175,9 @@
 
 ### Closed Issues
 
-A total of 9 issues were closed in this release:
+A total of 10 issues were closed in this release:
 
-[#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13550](https://github.com/stdlib-js/stdlib/issues/13550), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823), [#16737](https://github.com/stdlib-js/stdlib/issues/16737), [#16911](https://github.com/stdlib-js/stdlib/issues/16911), [#17781](https://github.com/stdlib-js/stdlib/issues/17781)
+[#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13550](https://github.com/stdlib-js/stdlib/issues/13550), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823), [#16737](https://github.com/stdlib-js/stdlib/issues/16737), [#16911](https://github.com/stdlib-js/stdlib/issues/16911), [#17781](https://github.com/stdlib-js/stdlib/issues/17781), [#17885](https://github.com/stdlib-js/stdlib/issues/17885)
 
 </section>
 
@@ -1188,6 +1189,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - **fix:** use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003) _(by Saurabh sharma, Athan Reines)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`2e57f26`](https://github.com/stdlib-js/stdlib/commit/2e57f26da468c448a29f64aca9721b1369013bf7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/zcopy-within` [(#17787)](https://github.com/stdlib-js/stdlib/pull/17787) _(by Gopal Raj Lohiya)_
 -   [`eb387d9`](https://github.com/stdlib-js/stdlib/commit/eb387d9bda3323b796e2365dfc9b925bb5291eb4) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/scopy-within` [(#17712)](https://github.com/stdlib-js/stdlib/pull/17712) _(by Gopal Raj Lohiya)_
@@ -2615,7 +2617,7 @@ A total of 9 issues were closed in this release:
 
 ### Contributors
 
-A total of 57 people contributed to this release. Thank you to the following contributors:
+A total of 58 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aayush Khanna
@@ -2658,6 +2660,7 @@ A total of 57 people contributed to this release. Thank you to the following con
 -   SARTHAK
 -   Sachin Pangal
 -   Samarth Kolarkar
+-   Saurabh sharma
 -   Shabareesh Shetty
 -   Sharman1661
 -   Shivam Kumar
