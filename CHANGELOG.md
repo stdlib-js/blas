@@ -1189,6 +1189,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`5dbfff3`](https://github.com/stdlib-js/stdlib/commit/5dbfff3ff9ce3e591df200b05db08d3a3d0e7e31) - **chore:** clean-up [(#18019)](https://github.com/stdlib-js/stdlib/pull/18019) _(by Philipp Burckhardt)_
 -   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - **fix:** use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003) _(by Saurabh sharma, Athan Reines)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`2e57f26`](https://github.com/stdlib-js/stdlib/commit/2e57f26da468c448a29f64aca9721b1369013bf7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/zcopy-within` [(#17787)](https://github.com/stdlib-js/stdlib/pull/17787) _(by Gopal Raj Lohiya)_
