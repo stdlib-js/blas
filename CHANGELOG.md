@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-28)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -1187,6 +1187,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`3ae9ad3`](https://github.com/stdlib-js/stdlib/commit/3ae9ad3437f09945c833c1309cc903207b90192e) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnancusumkbn` [(#17952)](https://github.com/stdlib-js/stdlib/pull/17952) _(by Prakhar Singh, Athan Reines)_
 -   [`ddef9f0`](https://github.com/stdlib-js/stdlib/commit/ddef9f081460456acef86d2dc05ca337477eb3b0) - **docs:** fix comment typo [(#17962)](https://github.com/stdlib-js/stdlib/pull/17962) _(by Philipp Burckhardt)_
 -   [`b671b45`](https://github.com/stdlib-js/stdlib/commit/b671b4513e5a9dd63ce894afa66f7c975b800867) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dfill-nan` [(#17847)](https://github.com/stdlib-js/stdlib/pull/17847) _(by Prakhar Singh, Muhammad Haris)_
