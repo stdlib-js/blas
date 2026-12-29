@@ -1188,6 +1188,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`2e57f26`](https://github.com/stdlib-js/stdlib/commit/2e57f26da468c448a29f64aca9721b1369013bf7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/zcopy-within` [(#17787)](https://github.com/stdlib-js/stdlib/pull/17787) _(by Gopal Raj Lohiya)_
 -   [`eb387d9`](https://github.com/stdlib-js/stdlib/commit/eb387d9bda3323b796e2365dfc9b925bb5291eb4) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/scopy-within` [(#17712)](https://github.com/stdlib-js/stdlib/pull/17712) _(by Gopal Raj Lohiya)_
 -   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - **fix:** use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983) _(by Deepanshu-Mehta)_
