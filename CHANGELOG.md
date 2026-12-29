@@ -1187,6 +1187,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`a04b290`](https://github.com/stdlib-js/stdlib/commit/a04b290e827ec36acba7573fa9c60f83fb7588db) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/cfill` [(#17928)](https://github.com/stdlib-js/stdlib/pull/17928) _(by Ayush Pathak)_
 -   [`512d9a3`](https://github.com/stdlib-js/stdlib/commit/512d9a3ece887eae46a0d59065087701e9be33a2) - **refactor:** use `hn::MulAdd` and `static inline` in `blas/base/daxpy` [(#17997)](https://github.com/stdlib-js/stdlib/pull/17997) _(by Chanho Lee)_
 -   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`3ae9ad3`](https://github.com/stdlib-js/stdlib/commit/3ae9ad3437f09945c833c1309cc903207b90192e) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnancusumkbn` [(#17952)](https://github.com/stdlib-js/stdlib/pull/17952) _(by Prakhar Singh, Athan Reines)_
@@ -2608,7 +2609,7 @@ A total of 9 issues were closed in this release:
 
 ### Contributors
 
-A total of 55 people contributed to this release. Thank you to the following contributors:
+A total of 56 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aayush Khanna
@@ -2624,6 +2625,7 @@ A total of 55 people contributed to this release. Thank you to the following con
 -   Athan Reines
 -   Atharva Patange
 -   Atishay Jain
+-   Ayush Pathak
 -   Chanho Lee
 -   Chirag Anand
 -   Debojit Dey
