@@ -1189,6 +1189,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`dd4cba8`](https://github.com/stdlib-js/stdlib/commit/dd4cba82eb8d21e23d9665a3fe01e962b46bac76) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/clogspace` [(#17915)](https://github.com/stdlib-js/stdlib/pull/17915) _(by Deepanshu-Mehta)_
 -   [`5947229`](https://github.com/stdlib-js/stdlib/commit/5947229c4387ebcfa66c9ff5bc9f8890041221ab) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/gaxpb` [(#17914)](https://github.com/stdlib-js/stdlib/pull/17914) _(by Deepanshu-Mehta)_
 -   [`73e576a`](https://github.com/stdlib-js/stdlib/commit/73e576acf3d7e6c316f06980720e95a142103be2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/gunitspace` [(#17902)](https://github.com/stdlib-js/stdlib/pull/17902) _(by Deepanshu-Mehta)_
 -   [`5dbfff3`](https://github.com/stdlib-js/stdlib/commit/5dbfff3ff9ce3e591df200b05db08d3a3d0e7e31) - **chore:** clean-up [(#18019)](https://github.com/stdlib-js/stdlib/pull/18019) _(by Philipp Burckhardt)_
