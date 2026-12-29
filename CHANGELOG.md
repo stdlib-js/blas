@@ -918,6 +918,7 @@
 
 ### Bug Fixes
 
+-   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983)
 -   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893)
 -   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788)
 -   [`c545ca1`](https://github.com/stdlib-js/stdlib/commit/c545ca16b604f0084406c5fa6b9c598262c26a5a) - return `β*C` when `K` is zero [(#16477)](https://github.com/stdlib-js/stdlib/pull/16477)
@@ -1187,6 +1188,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - **fix:** use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983) _(by Deepanshu-Mehta)_
 -   [`dc732b3`](https://github.com/stdlib-js/stdlib/commit/dc732b3521d102b4839d9fc92e0236c3cdd6f64f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/swxsa` [(#17976)](https://github.com/stdlib-js/stdlib/pull/17976) _(by paradox8239-k2)_
 -   [`a04b290`](https://github.com/stdlib-js/stdlib/commit/a04b290e827ec36acba7573fa9c60f83fb7588db) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/cfill` [(#17928)](https://github.com/stdlib-js/stdlib/pull/17928) _(by Ayush Pathak)_
 -   [`512d9a3`](https://github.com/stdlib-js/stdlib/commit/512d9a3ece887eae46a0d59065087701e9be33a2) - **refactor:** use `hn::MulAdd` and `static inline` in `blas/base/daxpy` [(#17997)](https://github.com/stdlib-js/stdlib/pull/17997) _(by Chanho Lee)_
