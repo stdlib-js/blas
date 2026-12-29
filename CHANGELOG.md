@@ -1189,6 +1189,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`73e576a`](https://github.com/stdlib-js/stdlib/commit/73e576acf3d7e6c316f06980720e95a142103be2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/gunitspace` [(#17902)](https://github.com/stdlib-js/stdlib/pull/17902) _(by Deepanshu-Mehta)_
 -   [`5dbfff3`](https://github.com/stdlib-js/stdlib/commit/5dbfff3ff9ce3e591df200b05db08d3a3d0e7e31) - **chore:** clean-up [(#18019)](https://github.com/stdlib-js/stdlib/pull/18019) _(by Philipp Burckhardt)_
 -   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - **fix:** use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003) _(by Saurabh sharma, Athan Reines)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
