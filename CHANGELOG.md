@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-30)
+## Unreleased (2026-12-31)
 
 <section class="features">
 
@@ -1189,6 +1189,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`f0e6088`](https://github.com/stdlib-js/stdlib/commit/f0e60886a5d0d64404c8b31418f580dfcb1af954) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dapx` [(#18101)](https://github.com/stdlib-js/stdlib/pull/18101) _(by Mayankkumar208)_
 -   [`45c765b`](https://github.com/stdlib-js/stdlib/commit/45c765bc1d0f0fc8d353caa1052a190306993df5) - **bench:** ensure all array elements are initialized [(#18022)](https://github.com/stdlib-js/stdlib/pull/18022) _(by DaKsH)_
 -   [`7fdb073`](https://github.com/stdlib-js/stdlib/commit/7fdb073a4a0e064b8426107b4db921ba18c5dd43) - **docs:** update examples [(#18042)](https://github.com/stdlib-js/stdlib/pull/18042) _(by stdlib-bot)_
 -   [`ae54634`](https://github.com/stdlib-js/stdlib/commit/ae546347184e5bfa47a6257276241dd00c902e21) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dapxsumkbn` [(#17916)](https://github.com/stdlib-js/stdlib/pull/17916) _(by Deepanshu-Mehta)_
@@ -2624,7 +2625,7 @@ A total of 10 issues were closed in this release:
 
 ### Contributors
 
-A total of 59 people contributed to this release. Thank you to the following contributors:
+A total of 60 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aayush Khanna
@@ -2660,6 +2661,7 @@ A total of 59 people contributed to this release. Thank you to the following con
 -   Kaustubh Patange
 -   KevinF718
 -   MJ
+-   Mayankkumar208
 -   Muhammad Haris
 -   Philipp Burckhardt
 -   Prakhar Singh
