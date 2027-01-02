@@ -1190,6 +1190,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`8c63578`](https://github.com/stdlib-js/stdlib/commit/8c63578de3f295cc707d4e7b3688b494c40e8977) - **docs:** update examples [(#18130)](https://github.com/stdlib-js/stdlib/pull/18130) _(by stdlib-bot)_
 -   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - **fix:** correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135) _(by Uday Gund)_
 -   [`888fff5`](https://github.com/stdlib-js/stdlib/commit/888fff505f349fb8e4e4834c46c8991df512408c) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dfill` [(#18062)](https://github.com/stdlib-js/stdlib/pull/18062) _(by Anshika gupta)_
 -   [`f0e6088`](https://github.com/stdlib-js/stdlib/commit/f0e60886a5d0d64404c8b31418f580dfcb1af954) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dapx` [(#18101)](https://github.com/stdlib-js/stdlib/pull/18101) _(by Mayankkumar208)_
